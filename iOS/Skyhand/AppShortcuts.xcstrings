@@ -1,0 +1,26 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "Connect to my computer with ${applicationName}": {
+      "localizations": {
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เชื่อมต่อคอมพิวเตอร์ด้วย ${applicationName}"
+          }
+        }
+      }
+    },
+    "Open my computer in ${applicationName}": {
+      "localizations": {
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เปิดคอมพิวเตอร์ใน ${applicationName}"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

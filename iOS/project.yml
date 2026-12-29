@@ -1,0 +1,120 @@
+name: Skyhand
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  developmentLanguage: en
+configFiles:
+  Debug: ../Config/Skyhand.xcconfig
+  Release: ../Config/Skyhand.xcconfig
+packages:
+  Skyhand:
+    path: ..
+targets:
+  Skyhand:
+    type: application
+    platform: iOS
+    sources:
+      - Skyhand
+      # Code the app and the widget share (today only closed parts, so the folder may be missing).
+      - path: Shared
+        optional: true
+    dependencies:
+      - package: Skyhand
+        product: RemoteClient
+      - package: Skyhand
+        product: RemoteProtocol
+      - package: Skyhand
+        product: RemoteMedia
+      - target: SkyhandWidget
+    entitlements:
+      path: Skyhand/Skyhand.entitlements
+      properties:
+        # The second group is shared with the Mac app: Macs on the same Apple Account publish their
+        # pairing entry there as a synchronizable (iCloud Keychain) item. It must stay second, so the
+        # first one remains the default group for this app's own items.
+        # The third group is the one the app had under its previous bundle id (LegacyMigration): the
+        # pairing made there is read from it, so nobody has to pair again.
+        keychain-access-groups: ["$(AppIdentifierPrefix)$(SKYHAND_BUNDLE_ID)", "$(AppIdentifierPrefix)$(SKYHAND_BUNDLE_ID).pairing", "$(AppIdentifierPrefix)$(SKYHAND_PREVIOUS_BUNDLE_ID)"]
+    info:
+      path: Skyhand/Info.plist
+      properties:
+        CFBundleURLTypes:
+          - CFBundleURLName: $(SKYHAND_BUNDLE_ID).pair
+            # macremote: links made before the rename.
+            CFBundleURLSchemes: [skyhand, macremote]
+        SkyhandRelayFallback: $(SKYHAND_RELAY_FALLBACK)
+        SkyhandRelayAddress: $(SKYHAND_RELAY_ADDRESS)
+        SkyhandRelayPins: $(SKYHAND_RELAY_PINS)
+        SkyhandPrivacyURL: $(SKYHAND_PRIVACY_URL)
+        SkyhandKeychainGroup: $(AppIdentifierPrefix)$(SKYHAND_BUNDLE_ID)
+        SkyhandPairingGroup: $(AppIdentifierPrefix)$(SKYHAND_BUNDLE_ID).pairing
+        SkyhandPreviousBundleID: $(SKYHAND_PREVIOUS_BUNDLE_ID)
+        SkyhandPreviousKeychainGroup: $(AppIdentifierPrefix)$(SKYHAND_PREVIOUS_BUNDLE_ID)
+        # Without it iOS holds every animation of an app on an iPhone at 60 a second, also on a 120 Hz display.
+        CADisableMinimumFrameDurationOnPhone: true
+        # Standard encryption only (CryptoKit, TLS): no export compliance questions at upload.
+        ITSAppUsesNonExemptEncryption: false
+        NSCameraUsageDescription: "Skyhand uses the camera to scan the pairing code shown on your Mac."
+        NSMicrophoneUsageDescription: "Skyhand uses the microphone to turn your speech into text for your Mac."
+        UIFileSharingEnabled: true
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+          UIImageName: LaunchMark
+          UIImageRespectsSafeAreaInsets: false
+        LSSupportsOpeningDocumentsInPlace: true
+        NSPhotoLibraryAddUsageDescription: "Skyhand saves the parts of your Mac screen you choose to Photos."
+        NSPhotoLibraryUsageDescription: "Skyhand sends the photos you choose to your Mac."
+        NSFaceIDUsageDescription: "Skyhand asks for Face ID when you open it, so that nobody else holding your iPhone can control your Mac, and before it sends your Mac password."
+        NSSpeechRecognitionUsageDescription: "Skyhand turns your speech (Thai or English) into text to type on your Mac."
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(SKYHAND_BUNDLE_ID)
+        PRODUCT_NAME: Skyhand
+        CODE_SIGN_STYLE: Automatic
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SWIFT_VERSION: "5.0"
+        MARKETING_VERSION: "0.1"
+        CURRENT_PROJECT_VERSION: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_FILE: Skyhand/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        INFOPLIST_KEY_CFBundleDisplayName: Skyhand
+        SWIFT_EMIT_LOC_STRINGS: YES
+        LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+        INFOPLIST_KEY_UIStatusBarHidden: YES
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_NSLocalNetworkUsageDescription: "Skyhand connects directly to your Mac to show its screen and send mouse and keyboard input."
+  SkyhandWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - SkyhandWidget
+      # Code the app and the widget share (today only closed parts, so the folder may be missing).
+      - path: Shared
+        optional: true
+    entitlements:
+      path: SkyhandWidget/SkyhandWidget.entitlements
+      properties:
+        keychain-access-groups: ["$(AppIdentifierPrefix)$(SKYHAND_BUNDLE_ID)"]
+    info:
+      path: SkyhandWidget/Info.plist
+      properties:
+        CFBundleDisplayName: Skyhand
+        SkyhandKeychainGroup: $(AppIdentifierPrefix)$(SKYHAND_BUNDLE_ID)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(SKYHAND_BUNDLE_ID).widget
+        PRODUCT_NAME: SkyhandWidget
+        CODE_SIGN_STYLE: Automatic
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SWIFT_VERSION: "5.0"
+        MARKETING_VERSION: "0.1"
+        CURRENT_PROJECT_VERSION: "1"
+        GENERATE_INFOPLIST_FILE: YES

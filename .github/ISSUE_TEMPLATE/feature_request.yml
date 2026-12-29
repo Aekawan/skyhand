@@ -1,0 +1,52 @@
+name: Feature request
+description: Suggest an improvement or a new feature.
+labels: ["enhancement", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Skyhand is deliberately focused on using your own Mac from your iPhone while you are away from it.
+        Requests that fit that job are the most likely to be accepted.
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What moment sends you back to the Mac, or what is hard today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you would like
+      description: Describe the behavior you have in mind. Sketches or screenshots welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Workarounds you use today, or how other tools handle it.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      multiple: true
+      options:
+        - Screen and controls
+        - Clipboard and files
+        - Region tools and OCR
+        - Unlock and power
+        - Connectivity and relay
+        - Localization
+        - Other
+  - type: textarea
+    id: security
+    attributes:
+      label: Security and privacy impact
+      description: Would this give a paired phone, the relay or the Mac new capabilities or data? Leave empty if none.
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Contributing
+      options:
+        - label: I would like to work on this myself.

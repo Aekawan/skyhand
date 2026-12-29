@@ -1,0 +1,12 @@
+// Copy to Config/Local.xcconfig (not committed) and fill in. Used by iOS/project.yml.
+DEVELOPMENT_TEAM =
+// The iPhone app's bundle id; the widget appends .widget.
+SKYHAND_BUNDLE_ID = com.example.skyhand
+// Relay ("host:port"); empty = no relay. Use $() to keep the // in a value from becoming a comment.
+SKYHAND_RELAY_FALLBACK =
+// Newer name for the same relay server, used instead of SKYHAND_RELAY_FALLBACK once it resolves.
+SKYHAND_RELAY_ADDRESS =
+// Where the privacy policy (docs/PRIVACY.md) is published; shown next to the Pro offer.
+SKYHAND_PRIVACY_URL =
+// Relay TLS key pins from scripts/relay-tls-keys.sh.
+SKYHAND_RELAY_PINS =

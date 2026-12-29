@@ -1,0 +1,4526 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    " (main)" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " (จอหลัก)"
+          }
+        }
+      }
+    },
+    "%@\nReconnecting automatically…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@\nกำลังต่อใหม่อัตโนมัติ…"
+          }
+        }
+      }
+    },
+    "%@ and %lld more" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ และอีก %2$lld ไฟล์"
+          }
+        }
+      }
+    },
+    "%@%@ · %lld×%lld" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@%2$@ · %3$lld×%4$lld"
+          }
+        }
+      }
+    },
+    "%lld d %lld hr" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld วัน %2$lld ชม."
+          }
+        }
+      }
+    },
+    "%lld hr %lld min" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld ชม. %2$lld นาที"
+          }
+        }
+      }
+    },
+    "%lld images from Mac are on the clipboard." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รูปจาก Mac %lld รูป อยู่ในคลิปบอร์ดแล้ว"
+          }
+        }
+      }
+    },
+    "%lld min" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld นาที"
+          }
+        }
+      }
+    },
+    "%lld windows" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld หน้าต่าง"
+          }
+        }
+      }
+    },
+    "%lld%% · Charging" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%% · กำลังชาร์จ"
+          }
+        }
+      }
+    },
+    "%lld%% · On battery" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%% · ใช้แบต"
+          }
+        }
+      }
+    },
+    "%lld%% · Plugged in" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%% · เสียบไฟ"
+          }
+        }
+      }
+    },
+    "(Untitled)" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "(ไม่มีชื่อ)"
+          }
+        }
+      }
+    },
+    "1 window" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 หน้าต่าง"
+          }
+        }
+      }
+    },
+    "Add command" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เพิ่มคำสั่ง"
+          }
+        }
+      }
+    },
+    "Added to the Mac clipboard" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "วางไว้ในคลิปบอร์ดของ Mac แล้ว"
+          }
+        }
+      }
+    },
+    "Allow" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อนุญาต"
+          }
+        }
+      }
+    },
+    "Allow screen and control access" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อนุญาตให้เห็นจอและควบคุม"
+          }
+        }
+      }
+    },
+    "Another network app on this iPhone may be blocking a direct connection" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Another network app on this iPad may be blocking a direct connection"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Another network app on this iPhone may be blocking a direct connection"
+                }
+              }
+            }
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แอปเครือข่ายอื่นในมือถือเปิดอยู่ อาจทำให้ต่อตรงไม่ได้"
+          }
+        }
+      }
+    },
+    "Anyone at the Mac sees only a black screen, while you keep seeing and using it as usual. The screen stays hidden even after you leave the app.\nTo show the screen at the Mac: press ⌃⌥⌘O or click the notice on the black screen, then enter the Mac password.\nLock Mac when done: the Mac locks as soon as you disconnect. If the connection drops, it locks if you don’t reconnect within 2 minutes." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คนหน้าเครื่องจะเห็นแค่จอดำ ส่วนในมือถือยังเห็นและใช้งานได้ตามปกติ จอยังซ่อนอยู่แม้ออกจากแอป\nเปิดจอที่ Mac เอง: กด ⌃⌥⌘O หรือคลิกป้ายบนจอดำ แล้วใส่รหัสผ่าน Mac\nล็อก Mac เมื่อเลิกใช้: กดตัดการเชื่อมต่อแล้ว Mac จะล็อกทันที ถ้าสัญญาณหลุดไปเอง จะล็อกเมื่อไม่ได้ต่อกลับภายใน 2 นาที"
+          }
+        }
+      }
+    },
+    "Apps and windows" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แอปและหน้าต่าง"
+          }
+        }
+      }
+    },
+    "Areas being watched: %lld" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จุดที่กำลังเฝ้าดู: %lld"
+          }
+        }
+      }
+    },
+    "Asks you to confirm first" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จะถามยืนยันก่อน"
+          }
+        }
+      }
+    },
+    "At home" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ในบ้าน"
+          }
+        }
+      }
+    },
+    "Battery" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แบตเตอรี่"
+          }
+        }
+      }
+    },
+    "Brightness" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ความสว่างจอ"
+          }
+        }
+      }
+    },
+    "Camera access is off" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยังไม่ได้อนุญาตกล้อง"
+          }
+        }
+      }
+    },
+    "Camera viewfinder" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ภาพจากกล้อง"
+          }
+        }
+      }
+    },
+    "Can't listen" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ฟังเสียงไม่ได้"
+          }
+        }
+      }
+    },
+    "Can't open this folder" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดโฟลเดอร์นี้ไม่ได้"
+          }
+        }
+      }
+    },
+    "Can't reach the Mac. It may be asleep or off." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ต่อ Mac ไม่ได้ เครื่องอาจหลับหรือปิดอยู่"
+          }
+        }
+      }
+    },
+    "Can't reach · The Mac may be asleep or on another network" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ต่อไม่ถึง · Mac อาจหลับหรืออยู่คนละเครือข่าย"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยกเลิก"
+          }
+        }
+      }
+    },
+    "Captured image" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ภาพที่แคปไว้"
+          }
+        }
+      }
+    },
+    "Change Mac password" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปลี่ยนรหัส Mac"
+          }
+        }
+      }
+    },
+    "Checking status…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังตรวจสถานะ…"
+          }
+        }
+      }
+    },
+    "Checking what’s open on the Mac…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังดูว่า Mac เปิดอะไรอยู่…"
+          }
+        }
+      }
+    },
+    "Checking…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังตรวจ…"
+          }
+        }
+      }
+    },
+    "Choose display" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เลือกจอ"
+          }
+        }
+      }
+    },
+    "Clear line" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ล้างบรรทัด"
+          }
+        }
+      }
+    },
+    "Click the field on the Mac first, then tap Send." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คลิกช่องบน Mac ที่จะพิมพ์ก่อน แล้วค่อยกดส่ง"
+          }
+        }
+      }
+    },
+    "Clipboard" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คลิปบอร์ด"
+          }
+        }
+      }
+    },
+    "Close" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปิด"
+          }
+        }
+      }
+    },
+    "Close typing box" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปิดช่องพิมพ์"
+          }
+        }
+      }
+    },
+    "Close window ⌘W" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปิดหน้าต่าง ⌘W"
+          }
+        }
+      }
+    },
+    "Code sent" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่งรหัสแล้ว"
+          }
+        }
+      }
+    },
+    "Codes from SMS appear above the keyboard. Tap to fill them in." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รหัสที่มาทาง SMS จะขึ้นเหนือคีย์บอร์ด แตะเพื่อใส่ได้เลย"
+          }
+        }
+      }
+    },
+    "Connect" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เชื่อมต่อ"
+          }
+        }
+      }
+    },
+    "Connect to %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เชื่อมต่อ %@"
+          }
+        }
+      }
+    },
+    "Connect to Mac" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เชื่อมต่อ Mac"
+          }
+        }
+      }
+    },
+    "Connect to last Mac when Skyhand opens" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดแอปแล้วต่อ Mac ล่าสุดทันที"
+          }
+        }
+      }
+    },
+    "Connect to your most recent Mac in one tap." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แตะครั้งเดียว ต่อเข้า Mac เครื่องล่าสุด"
+          }
+        }
+      }
+    },
+    "Connecting to %@…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังเชื่อมต่อ %@…"
+          }
+        }
+      }
+    },
+    "Connection closed" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การเชื่อมต่อถูกปิด"
+          }
+        }
+      }
+    },
+    "Connection lost" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การเชื่อมต่อหลุด"
+          }
+        }
+      }
+    },
+    "Connection lost. Reconnecting…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สัญญาณหาย กำลังต่อใหม่…"
+          }
+        }
+      }
+    },
+    "Connection stats" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สถิติการเชื่อมต่อ"
+          }
+        }
+      }
+    },
+    "Copied" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คัดลอกแล้ว"
+          }
+        }
+      }
+    },
+    "Copy as image" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คัดลอกเป็นรูป"
+          }
+        }
+      }
+    },
+    "Copy text" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คัดลอกข้อความ"
+          }
+        }
+      }
+    },
+    "Copy to iPhone" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Copy to iPad"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Copy to iPhone"
+                }
+              }
+            }
+          }
+        },
+        "th" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "คัดลอกลง iPad"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "คัดลอกลง iPhone"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Copy ⌘C" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คัดลอก ⌘C"
+          }
+        }
+      }
+    },
+    "Copying image…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังคัดลอกรูป…"
+          }
+        }
+      }
+    },
+    "Couldn't connect" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เชื่อมต่อไม่ได้"
+          }
+        }
+      }
+    },
+    "Couldn't pair" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จับคู่ไม่สำเร็จ"
+          }
+        }
+      }
+    },
+    "Couldn't reach the unlock helper (%@). Is it installed on the Mac?" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ต่อตัวปลดล็อกไม่ได้ (%@) ติดตั้งตัวปลดล็อกบน Mac แล้วหรือยัง"
+          }
+        }
+      }
+    },
+    "Couldn't save. Set an iPhone passcode first." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Couldn't save. Set an iPad passcode first."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Couldn't save. Set an iPhone passcode first."
+                }
+              }
+            }
+          }
+        },
+        "th" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "บันทึกไม่ได้ ต้องตั้งรหัสล็อก iPad ก่อน"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "บันทึกไม่ได้ ต้องตั้งรหัสล็อก iPhone ก่อน"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Couldn’t capture that area" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ถ่ายภาพส่วนนั้นไม่ได้"
+          }
+        }
+      }
+    },
+    "Couldn’t save. Check Photos access in Settings." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บันทึกไม่ได้ ลองตรวจสิทธิ์เข้าถึงรูปภาพในการตั้งค่า"
+          }
+        }
+      }
+    },
+    "Couldn’t save. Check Photos access." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บันทึกไม่ได้ ตรวจสิทธิ์เข้าถึงรูปภาพ"
+          }
+        }
+      }
+    },
+    "Couldn’t start the microphone: %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดไมโครโฟนไม่ได้: %@"
+          }
+        }
+      }
+    },
+    "Delete" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลบ"
+          }
+        }
+      }
+    },
+    "Dictate" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พิมพ์ด้วยเสียง"
+          }
+        }
+      }
+    },
+    "Direct" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Direct"
+          }
+        }
+      }
+    },
+    "Direct over the internet" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ต่อตรงผ่านอินเทอร์เน็ต"
+          }
+        }
+      }
+    },
+    "Direct · Same Wi-Fi" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ต่อตรง · Wi-Fi เดียวกัน"
+          }
+        }
+      }
+    },
+    "Disconnect" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตัดการเชื่อมต่อ"
+          }
+        }
+      }
+    },
+    "Dismiss" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปิดข้อความนี้"
+          }
+        }
+      }
+    },
+    "Display and sound" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จอและเสียง"
+          }
+        }
+      }
+    },
+    "Done" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เสร็จ"
+          }
+        }
+      }
+    },
+    "Don’t press Enter after" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่ต้องกด Enter"
+          }
+        }
+      }
+    },
+    "Down arrow" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลูกศรลง"
+          }
+        }
+      }
+    },
+    "Download" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ดาวน์โหลด"
+          }
+        }
+      }
+    },
+    "Downloaded · %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ดาวน์โหลดแล้ว · %@"
+          }
+        }
+      }
+    },
+    "Downloading" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังดาวน์โหลด"
+          }
+        }
+      }
+    },
+    "Downloads to this iPhone" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Downloads to this iPad"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Downloads to this iPhone"
+                }
+              }
+            }
+          }
+        },
+        "th" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "ดาวน์โหลดมาที่ iPad เครื่องนี้"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "ดาวน์โหลดมาที่ iPhone เครื่องนี้"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Drag one finger to move the pointer. Tap to click, tap with two fingers to right-click, and drag two fingers to scroll. Touch and hold, then drag, to drag and drop." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลากนิ้วเดียวเพื่อเลื่อนเมาส์ แตะเพื่อคลิก แตะสองนิ้วเพื่อคลิกขวา ลากสองนิ้วเพื่อเลื่อนหน้า กดค้างแล้วลากเพื่อลากวาง"
+          }
+        }
+      }
+    },
+    "Drag to move around the zoomed screen." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลากเพื่อเลื่อนดูจอที่ซูมอยู่"
+          }
+        }
+      }
+    },
+    "Drag to move the controls" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลากเพื่อย้ายแผงควบคุม"
+          }
+        }
+      }
+    },
+    "Drag to scroll in the Mac app." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลากเพื่อเลื่อนในแอปบน Mac"
+          }
+        }
+      }
+    },
+    "English" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "English"
+          }
+        }
+      }
+    },
+    "Everything between your iPhone and Mac is end-to-end encrypted. You only pair once." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Everything between your iPad and Mac is end-to-end encrypted. You only pair once."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Everything between your iPhone and Mac is end-to-end encrypted. You only pair once."
+                }
+              }
+            }
+          }
+        },
+        "th" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "ทุกอย่างระหว่าง iPad กับ Mac เข้ารหัสตลอดทาง จับคู่ครั้งเดียวก็พอ"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "ทุกอย่างระหว่าง iPhone กับ Mac เข้ารหัสตลอดทาง จับคู่ครั้งเดียวก็พอ"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Face ID wasn't confirmed, or no Mac password is saved." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยังไม่ได้สแกน Face ID หรือยังไม่ได้ตั้งรหัส Mac"
+          }
+        }
+      }
+    },
+    "File" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไฟล์"
+          }
+        }
+      }
+    },
+    "Files on Mac" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไฟล์บน Mac"
+          }
+        }
+      }
+    },
+    "Files sent to the Mac clipboard. Press ⌘V. Also saved in Downloads › Skyhand." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่งไฟล์ไปคลิปบอร์ด Mac แล้ว กด ⌘V (เก็บไว้ใน Downloads › Skyhand ด้วย)"
+          }
+        }
+      }
+    },
+    "For prompts in Terminal or an agent waiting for an answer. Sent to the selected field on the Mac." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สำหรับคำถามใน Terminal หรือ agent ที่รอคำตอบ ส่งไปยังช่องที่เลือกอยู่บน Mac"
+          }
+        }
+      }
+    },
+    "Forget saved password" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลบรหัสที่จำไว้"
+          }
+        }
+      }
+    },
+    "Forward delete" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลบไปข้างหน้า"
+          }
+        }
+      }
+    },
+    "Free disk space" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ดิสก์ว่าง"
+          }
+        }
+      }
+    },
+    "From Files" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จากแอปไฟล์"
+          }
+        }
+      }
+    },
+    "From Mac clipboard: %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คลิปบอร์ดจาก Mac: %@"
+          }
+        }
+      }
+    },
+    "From Mac: %@. Paste it, or find it in Files › Skyhand › From Mac." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไฟล์จาก Mac: %@ วางได้เลย หรือดูในแอปไฟล์ › Skyhand › From Mac"
+          }
+        }
+      }
+    },
+    "Front" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หน้าสุด"
+          }
+        }
+      }
+    },
+    "Gestures" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "วิธีควบคุม"
+          }
+        }
+      }
+    },
+    "Go to Downloads" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไปที่ Downloads"
+          }
+        }
+      }
+    },
+    "Go to folder" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไปที่โฟลเดอร์"
+          }
+        }
+      }
+    },
+    "Held down" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กดค้างอยู่"
+          }
+        }
+      }
+    },
+    "Hidden" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ซ่อนอยู่"
+          }
+        }
+      }
+    },
+    "Hidden · Face ID to send" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ซ่อนไว้ · สแกนหน้าก่อนส่ง"
+          }
+        }
+      }
+    },
+    "Hide Mac screen" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ซ่อนจอ Mac"
+          }
+        }
+      }
+    },
+    "Hide Spaces buttons" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ซ่อนปุ่มสลับหน้าจอ"
+          }
+        }
+      }
+    },
+    "Hide connection stats" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ซ่อนสถิติ"
+          }
+        }
+      }
+    },
+    "Hide controls" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ซ่อนแผงควบคุม"
+          }
+        }
+      }
+    },
+    "Hide joystick" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ซ่อนจอยสติ๊ก"
+          }
+        }
+      }
+    },
+    "Hide keyboard" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ซ่อนคีย์บอร์ด"
+          }
+        }
+      }
+    },
+    "Hide windows" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ซ่อนหน้าต่าง"
+          }
+        }
+      }
+    },
+    "Home" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บ้าน"
+          }
+        }
+      }
+    },
+    "Image" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รูป"
+          }
+        }
+      }
+    },
+    "Image (%lld pages)" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รูป (%lld หน้า)"
+          }
+        }
+      }
+    },
+    "Image copied" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คัดลอกรูปแล้ว"
+          }
+        }
+      }
+    },
+    "Image copied. Paste it in any app." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คัดลอกรูปแล้ว วางในแอปไหนก็ได้"
+          }
+        }
+      }
+    },
+    "Image from Mac is on the clipboard. Ready to paste." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รูปจาก Mac อยู่ในคลิปบอร์ดแล้ว วางได้เลย"
+          }
+        }
+      }
+    },
+    "Images sent to the Mac clipboard. Press ⌘V. Also saved in Downloads › Skyhand." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่งรูปไปคลิปบอร์ด Mac แล้ว กด ⌘V (เก็บไว้ใน Downloads › Skyhand ด้วย)"
+          }
+        }
+      }
+    },
+    "In the Skyhand menu, choose “Allow screen recording” and “Allow mouse and keyboard control”, then turn Skyhand on in System Settings." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ในเมนู Skyhand เลือก “อนุญาตการบันทึกหน้าจอ” และ “อนุญาตให้ควบคุมเมาส์และคีย์บอร์ด” แล้วเปิด Skyhand ในการตั้งค่าระบบ"
+          }
+        }
+      }
+    },
+    "Install Skyhand on your Mac" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ติดตั้ง Skyhand บน Mac"
+          }
+        }
+      }
+    },
+    "It can only be turned back on at the Mac." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดกลับได้ที่ตัวเครื่องเท่านั้น"
+          }
+        }
+      }
+    },
+    "It changes" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปลี่ยน"
+          }
+        }
+      }
+    },
+    "Joystick" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จอยสติ๊ก"
+          }
+        }
+      }
+    },
+    "Just restarted · Tap Unlock to sign in" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เพิ่งรีสตาร์ท · แตะปลดล็อกเพื่อเข้าเครื่อง"
+          }
+        }
+      }
+    },
+    "Keep awake" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กันเครื่องหลับ"
+          }
+        }
+      }
+    },
+    "Keyboard" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คีย์บอร์ด"
+          }
+        }
+      }
+    },
+    "Keyboard light" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไฟคีย์บอร์ด"
+          }
+        }
+      }
+    },
+    "Language" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ภาษา"
+          }
+        }
+      }
+    },
+    "Last used %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ใช้ล่าสุด %@"
+          }
+        }
+      }
+    },
+    "Left arrow" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลูกศรซ้าย"
+          }
+        }
+      }
+    },
+    "Link opened on Mac" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดลิงก์บน Mac แล้ว"
+          }
+        }
+      }
+    },
+    "Loading…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังอ่าน…"
+          }
+        }
+      }
+    },
+    "Lock" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ล็อกจอ"
+          }
+        }
+      }
+    },
+    "Lock Mac when done" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ล็อก Mac เมื่อเลิกใช้"
+          }
+        }
+      }
+    },
+    "Lock the Mac?" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ล็อกจอ Mac ไหม"
+          }
+        }
+      }
+    },
+    "Long capture" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แคปยาว"
+          }
+        }
+      }
+    },
+    "Mac is at the login window" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac รอเข้าสู่ระบบ"
+          }
+        }
+      }
+    },
+    "Mac is locked" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac ล็อกอยู่"
+          }
+        }
+      }
+    },
+    "Mac is locked · Tap to unlock" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac ล็อกอยู่ · แตะเพื่อปลดล็อก"
+          }
+        }
+      }
+    },
+    "Mac is unlocked" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac ไม่ได้ล็อก"
+          }
+        }
+      }
+    },
+    "Mac login password" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รหัสที่ใช้เข้า Mac"
+          }
+        }
+      }
+    },
+    "Mac not set up yet?" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยังไม่ได้ตั้งค่า Mac?"
+          }
+        }
+      }
+    },
+    "Mac screen" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จอ Mac"
+          }
+        }
+      }
+    },
+    "Mac screen hidden. People at the Mac see black; your iPhone still sees everything." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Mac screen hidden. People at the Mac see black; your iPad still sees everything."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Mac screen hidden. People at the Mac see black; your iPhone still sees everything."
+                }
+              }
+            }
+          }
+        },
+        "th" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "ซ่อนจอ Mac แล้ว คนที่อยู่หน้าเครื่องจะเห็นจอดำ ส่วน iPad ยังเห็นปกติ"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "ซ่อนจอ Mac แล้ว คนที่อยู่หน้าเครื่องจะเห็นจอดำ ส่วน iPhone ยังเห็นปกติ"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Mac screen is hidden" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ซ่อนจอ Mac อยู่"
+          }
+        }
+      }
+    },
+    "Mac sound" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เสียง Mac"
+          }
+        }
+      }
+    },
+    "Microphone access isn’t allowed. Turn it on in Settings › Skyhand." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยังไม่ได้อนุญาตไมโครโฟน เปิดได้ที่ การตั้งค่า › Skyhand"
+          }
+        }
+      }
+    },
+    "Minimized" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ย่ออยู่"
+          }
+        }
+      }
+    },
+    "Mission Control (all windows)" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mission Control (ดูทุกหน้าต่าง)"
+          }
+        }
+      }
+    },
+    "Mission Control: show all spaces" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mission Control: ดูทุกหน้าจอ"
+          }
+        }
+      }
+    },
+    "More" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เพิ่มเติม"
+          }
+        }
+      }
+    },
+    "Mute" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปิดเสียง"
+          }
+        }
+      }
+    },
+    "My Mac" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac ของฉัน"
+          }
+        }
+      }
+    },
+    "Name, e.g. Build log" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ชื่อจุด เช่น Build log"
+          }
+        }
+      }
+    },
+    "Name, e.g. Deploy" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ชื่อ เช่น Deploy"
+          }
+        }
+      }
+    },
+    "Name, e.g. OpenAI key" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ชื่อ เช่น OpenAI key"
+          }
+        }
+      }
+    },
+    "Name, like Build log" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ชื่อ เช่น Build log"
+          }
+        }
+      }
+    },
+    "Network changed. Reconnecting…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เครือข่ายเปลี่ยน กำลังต่อใหม่…"
+          }
+        }
+      }
+    },
+    "Next app" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แอปถัดไป"
+          }
+        }
+      }
+    },
+    "Next space" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หน้าจอทางขวา"
+          }
+        }
+      }
+    },
+    "No apps to show" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่มีแอปให้แสดง"
+          }
+        }
+      }
+    },
+    "No image" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่มีรูปภาพ"
+          }
+        }
+      }
+    },
+    "No open windows" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่มีหน้าต่างเปิด"
+          }
+        }
+      }
+    },
+    "No text found" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่พบข้อความ"
+          }
+        }
+      }
+    },
+    "Not sent" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่ได้ส่ง"
+          }
+        }
+      }
+    },
+    "Nothing on the clipboard can be sent" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่มีอะไรในคลิปบอร์ดที่ส่งได้"
+          }
+        }
+      }
+    },
+    "Nothing to set up. Your Mac and iPhone connect directly, with no server in between." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Nothing to set up. Your Mac and iPad connect directly, with no server in between."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Nothing to set up. Your Mac and iPhone connect directly, with no server in between."
+                }
+              }
+            }
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่ต้องตั้งค่าอะไรเพิ่ม เชื่อมต่อตรงระหว่างสองเครื่อง ไม่ผ่านเซิร์ฟเวอร์ใด"
+          }
+        }
+      }
+    },
+    "Notify when" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แจ้งเตือนเมื่อ"
+          }
+        }
+      }
+    },
+    "Off" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยังไม่เปิด"
+          }
+        }
+      }
+    },
+    "Off (the Mac may sleep and become unreachable)" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปิด (Mac อาจหลับแล้วต่อไม่ได้)"
+          }
+        }
+      }
+    },
+    "On" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดอยู่"
+          }
+        }
+      }
+    },
+    "On your Mac, click the Skyhand icon in the menu bar, then choose “Pair a new device”. Each code works once, within 10 minutes." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บน Mac คลิกไอคอน Skyhand บนแถบเมนู แล้วเลือก “จับคู่อุปกรณ์ใหม่” รหัสแต่ละอันใช้ได้ครั้งเดียว ภายใน 10 นาที"
+          }
+        }
+      }
+    },
+    "On your Mac, click “Copy link” in the pairing window, then paste it below." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บน Mac คลิก “คัดลอกลิงก์” ในหน้าต่างจับคู่ แล้ววางด้านล่างนี้"
+          }
+        }
+      }
+    },
+    "Open Settings" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดการตั้งค่า"
+          }
+        }
+      }
+    },
+    "Open app" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดแอป"
+          }
+        }
+      }
+    },
+    "Open it once. Its icon appears in the menu bar at the top of the screen." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดแอปหนึ่งครั้ง ไอคอนจะขึ้นบนแถบเมนูด้านบนของจอ"
+          }
+        }
+      }
+    },
+    "Open on Mac" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดบน Mac"
+          }
+        }
+      }
+    },
+    "Open this app" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดแอปนี้"
+          }
+        }
+      }
+    },
+    "Opening folder…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังเปิดโฟลเดอร์…"
+          }
+        }
+      }
+    },
+    "Opens Skyhand and connects to your most recent Mac." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิด Skyhand แล้วเชื่อมต่อ Mac ที่ใช้ล่าสุด"
+          }
+        }
+      }
+    },
+    "Opens it on the Mac" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดบน Mac"
+          }
+        }
+      }
+    },
+    "Opens the folder" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดโฟลเดอร์"
+          }
+        }
+      }
+    },
+    "Or type the link: skyhand://pair?…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หรือพิมพ์ลิงก์: skyhand://pair?…"
+          }
+        }
+      }
+    },
+    "Other ways to watch…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เฝ้าดูแบบอื่น…"
+          }
+        }
+      }
+    },
+    "Over %lld MB. Send it from Files instead." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ใหญ่เกิน %lld MB ส่งผ่านหน้าไฟล์แทน"
+          }
+        }
+      }
+    },
+    "Pair a Mac" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จับคู่ Mac"
+          }
+        }
+      }
+    },
+    "Pairing link" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลิงก์จับคู่"
+          }
+        }
+      }
+    },
+    "Password or key" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รหัสผ่านหรือ key"
+          }
+        }
+      }
+    },
+    "Password saved" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จำรหัสแล้ว"
+          }
+        }
+      }
+    },
+    "Password, API key, token" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รหัสผ่าน, API key, token"
+          }
+        }
+      }
+    },
+    "Paste link from Mac" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "วางลิงก์จาก Mac"
+          }
+        }
+      }
+    },
+    "Paste or type on your iPhone, then send it to the selected field on the Mac. Links can open right on the Mac." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Paste or type on your iPad, then send it to the selected field on the Mac. Links can open right on the Mac."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Paste or type on your iPhone, then send it to the selected field on the Mac. Links can open right on the Mac."
+                }
+              }
+            }
+          }
+        },
+        "th" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "วางจาก iPad หรือพิมพ์ แล้วส่งไปพิมพ์ในช่องที่เลือกบน Mac ถ้าเป็นลิงก์ เปิดบน Mac ได้เลย"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "วางจาก iPhone หรือพิมพ์ แล้วส่งไปพิมพ์ในช่องที่เลือกบน Mac ถ้าเป็นลิงก์ เปิดบน Mac ได้เลย"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Paste with ⌘V (faster for long text)" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "วางด้วย ⌘V (เร็วกว่า เหมาะกับข้อความยาว)"
+          }
+        }
+      }
+    },
+    "Paste ⌘V" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "วาง ⌘V"
+          }
+        }
+      }
+    },
+    "Pasted on Mac" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "วางบน Mac แล้ว"
+          }
+        }
+      }
+    },
+    "Paused while in the background" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พักการเชื่อมต่อขณะอยู่เบื้องหลัง"
+          }
+        }
+      }
+    },
+    "Permissions" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สิทธิ์"
+          }
+        }
+      }
+    },
+    "Photos and videos" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รูปและวิดีโอ"
+          }
+        }
+      }
+    },
+    "Plugged in" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เสียบไฟ"
+          }
+        }
+      }
+    },
+    "Point the camera at the code on your Mac" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หันกล้องไปที่รหัสบน Mac"
+          }
+        }
+      }
+    },
+    "Point the camera at the pairing code on your Mac. Skyhand pairs as soon as it sees the code." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หันกล้องไปที่รหัสจับคู่บน Mac Skyhand จะจับคู่ทันทีที่เห็นรหัส"
+          }
+        }
+      }
+    },
+    "Pointer stick" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จอยเลื่อนเมาส์"
+          }
+        }
+      }
+    },
+    "Power" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เครื่อง"
+          }
+        }
+      }
+    },
+    "Press Enter after" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กด Enter ต่อท้าย"
+          }
+        }
+      }
+    },
+    "Presses Enter after" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กด Enter ต่อท้าย"
+          }
+        }
+      }
+    },
+    "Preview %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ดูตัวอย่าง %@"
+          }
+        }
+      }
+    },
+    "Previous app" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แอปก่อนหน้า"
+          }
+        }
+      }
+    },
+    "Previous command" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คำสั่งก่อนหน้า"
+          }
+        }
+      }
+    },
+    "Previous space" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หน้าจอทางซ้าย"
+          }
+        }
+      }
+    },
+    "Put the Mac to sleep?" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พักเครื่อง Mac ไหม"
+          }
+        }
+      }
+    },
+    "Quick actions" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เมนูลัด"
+          }
+        }
+      }
+    },
+    "Quick replies" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตอบเร็ว"
+          }
+        }
+      }
+    },
+    "Reading text to translate…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังอ่านข้อความเพื่อแปล…"
+          }
+        }
+      }
+    },
+    "Reading text…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังอ่านข้อความ…"
+          }
+        }
+      }
+    },
+    "Recognized text" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ข้อความที่อ่านได้"
+          }
+        }
+      }
+    },
+    "Reconnecting…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังต่อกลับ…"
+          }
+        }
+      }
+    },
+    "Refresh" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รีเฟรช"
+          }
+        }
+      }
+    },
+    "Release" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปล่อย"
+          }
+        }
+      }
+    },
+    "Remember for next time (Face ID each time)" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จำไว้ใช้ครั้งหน้า (สแกนหน้าทุกครั้ง)"
+          }
+        }
+      }
+    },
+    "Remove %@?" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เลิกใช้ %@?"
+          }
+        }
+      }
+    },
+    "Remove from iPhone" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Remove from iPad"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Remove from iPhone"
+                }
+              }
+            }
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลบออกจากมือถือ"
+          }
+        }
+      }
+    },
+    "Remove this area" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลบจุดนี้"
+          }
+        }
+      }
+    },
+    "Reset zoom" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กลับขนาดเต็มจอ"
+          }
+        }
+      }
+    },
+    "Restart" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รีสตาร์ท"
+          }
+        }
+      }
+    },
+    "Restart %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รีสตาร์ท %@"
+          }
+        }
+      }
+    },
+    "Restart %@?" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รีสตาร์ท %@?"
+          }
+        }
+      }
+    },
+    "Restart and sign right back in" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รีสตาร์ท แล้วเข้าเครื่องได้เลย"
+          }
+        }
+      }
+    },
+    "Restart the Mac?" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รีสตาร์ท Mac ไหม"
+          }
+        }
+      }
+    },
+    "Right" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ขวา"
+          }
+        }
+      }
+    },
+    "Right arrow" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลูกศรขวา"
+          }
+        }
+      }
+    },
+    "Same Wi-Fi works right away" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wi-Fi เดียวกัน ใช้ได้ทันที"
+          }
+        }
+      }
+    },
+    "Save" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บันทึก"
+          }
+        }
+      }
+    },
+    "Save a command" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บันทึกคำสั่ง"
+          }
+        }
+      }
+    },
+    "Save commands you use often or keys you enter again and again, then send them with one tap." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บันทึกคำสั่งที่ใช้บ่อย หรือ key ที่ต้องใส่ซ้ำ แล้วส่งได้ในแตะเดียว"
+          }
+        }
+      }
+    },
+    "Save this area for later" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บันทึกจุดนี้ไว้ใช้ซ้ำ"
+          }
+        }
+      }
+    },
+    "Save this spot" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บันทึกจุดนี้"
+          }
+        }
+      }
+    },
+    "Save to Photos" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บันทึกลงรูปภาพ"
+          }
+        }
+      }
+    },
+    "Saved" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ที่บันทึกไว้"
+          }
+        }
+      }
+    },
+    "Saved areas" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จุดที่บันทึก"
+          }
+        }
+      }
+    },
+    "Saved to Photos" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บันทึกลงรูปภาพแล้ว"
+          }
+        }
+      }
+    },
+    "Saved “%@”. Find it in the floating button." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บันทึกจุด “%@” แล้ว ใช้ได้จากปุ่มลอย"
+          }
+        }
+      }
+    },
+    "Saving image…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังบันทึกรูป…"
+          }
+        }
+      }
+    },
+    "Scan a new code" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สแกนรหัสใหม่"
+          }
+        }
+      }
+    },
+    "Scan pairing code" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สแกนรหัสจับคู่"
+          }
+        }
+      }
+    },
+    "Screen" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ทั้งจอ"
+          }
+        }
+      }
+    },
+    "Scroll" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เลื่อน"
+          }
+        }
+      }
+    },
+    "Scroll stick" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จอยเลื่อนหน้า"
+          }
+        }
+      }
+    },
+    "Scrolling and stitching… Don’t touch the screen yet." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังเลื่อนลงและต่อภาพ… อย่าเพิ่งแตะจอ"
+          }
+        }
+      }
+    },
+    "Search apps and windows" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ค้นหาแอปหรือหน้าต่าง"
+          }
+        }
+      }
+    },
+    "Secret" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ความลับ"
+          }
+        }
+      }
+    },
+    "Select again" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เลือกใหม่"
+          }
+        }
+      }
+    },
+    "Send" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่งงาน"
+          }
+        }
+      }
+    },
+    "Send %@ to your Mac" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่ง %@ ไปที่ Mac"
+          }
+        }
+      }
+    },
+    "Send + Enter" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่ง + Enter"
+          }
+        }
+      }
+    },
+    "Send securely" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่งแบบซ่อน"
+          }
+        }
+      }
+    },
+    "Send text" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่งข้อความ"
+          }
+        }
+      }
+    },
+    "Send text, passwords, codes" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่งข้อความ รหัสผ่าน OTP"
+          }
+        }
+      }
+    },
+    "Send to Mac" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่งเข้า Mac"
+          }
+        }
+      }
+    },
+    "Send to Mac clipboard" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่งไปคลิปบอร์ดของ Mac"
+          }
+        }
+      }
+    },
+    "Send to this folder on the Mac" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่งไปที่โฟลเดอร์นี้บน Mac"
+          }
+        }
+      }
+    },
+    "Send what you copied on your iPhone (text, images, files) to the Mac clipboard, then press ⌘V. Anything you copy on the Mac can be pasted on your iPhone too (up to 16 MB; files are also saved in Files › Skyhand › From Mac)." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Send what you copied on your iPad (text, images, files) to the Mac clipboard, then press ⌘V. Anything you copy on the Mac can be pasted on your iPad too (up to 16 MB; files are also saved in Files › Skyhand › From Mac)."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Send what you copied on your iPhone (text, images, files) to the Mac clipboard, then press ⌘V. Anything you copy on the Mac can be pasted on your iPhone too (up to 16 MB; files are also saved in Files › Skyhand › From Mac)."
+                }
+              }
+            }
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่งสิ่งที่คัดลอกในมือถือ (ข้อความ รูป ไฟล์) ไปคลิปบอร์ด Mac แล้วกด ⌘V และสิ่งที่คัดลอกบน Mac ก็วางในมือถือได้เลย (ไม่เกิน 16 MB ไฟล์จะเก็บไว้ในแอปไฟล์ › Skyhand › From Mac ด้วย)"
+          }
+        }
+      }
+    },
+    "Sending" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังส่ง"
+          }
+        }
+      }
+    },
+    "Sending…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังส่งคำสั่ง…"
+          }
+        }
+      }
+    },
+    "Sends it to the selected field on the Mac" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่งไปยังช่องที่เลือกอยู่บน Mac"
+          }
+        }
+      }
+    },
+    "Sent" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่งแล้ว"
+          }
+        }
+      }
+    },
+    "Sent %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่ง %@ แล้ว"
+          }
+        }
+      }
+    },
+    "Sent clipboard to Mac" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่งคลิปบอร์ดไป Mac แล้ว"
+          }
+        }
+      }
+    },
+    "Sent to %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่งแล้ว → %@"
+          }
+        }
+      }
+    },
+    "Set Mac password" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตั้งรหัส Mac"
+          }
+        }
+      }
+    },
+    "Set a password to unlock" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตั้งรหัสเพื่อปลดล็อก"
+          }
+        }
+      }
+    },
+    "Set up in three steps" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตั้งค่า 3 ขั้นตอน"
+          }
+        }
+      }
+    },
+    "Settings" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตั้งค่า"
+          }
+        }
+      }
+    },
+    "Share" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แชร์"
+          }
+        }
+      }
+    },
+    "Share %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แชร์ %@"
+          }
+        }
+      }
+    },
+    "Shortcuts" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปุ่มลัด"
+          }
+        }
+      }
+    },
+    "Show" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แสดง"
+          }
+        }
+      }
+    },
+    "Show Mac screen" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดจอ Mac กลับ"
+          }
+        }
+      }
+    },
+    "Show desktop" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แสดงเดสก์ท็อป"
+          }
+        }
+      }
+    },
+    "Show windows" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แสดงหน้าต่าง"
+          }
+        }
+      }
+    },
+    "Shows less" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แสดงน้อยลง"
+          }
+        }
+      }
+    },
+    "Shows more detail" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แสดงรายละเอียดเพิ่ม"
+          }
+        }
+      }
+    },
+    "Shut down" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปิดเครื่อง"
+          }
+        }
+      }
+    },
+    "Shut down the Mac?" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปิดเครื่อง Mac ไหม"
+          }
+        }
+      }
+    },
+    "Sleep" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พักเครื่อง"
+          }
+        }
+      }
+    },
+    "Someone will need to enter the password at the Mac after it starts up. If you’re away from the Mac, use “Restart and sign right back in” above instead." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แบบนี้ต้องใส่รหัสที่หน้าเครื่องหลังเปิดขึ้นมา ถ้าอยู่ไกลเครื่อง ใช้ “รีสตาร์ท แล้วเข้าเครื่องได้เลย” ด้านบนแทน"
+          }
+        }
+      }
+    },
+    "Space to the left" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Space ทางซ้าย"
+          }
+        }
+      }
+    },
+    "Space to the right" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Space ทางขวา"
+          }
+        }
+      }
+    },
+    "Spaces buttons" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปุ่มสลับหน้าจอ (Spaces)"
+          }
+        }
+      }
+    },
+    "Speak" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พูด"
+          }
+        }
+      }
+    },
+    "Speech recognition isn’t allowed. Turn it on in Settings › Skyhand." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยังไม่ได้อนุญาตการรู้จำเสียง เปิดได้ที่ การตั้งค่า › Skyhand"
+          }
+        }
+      }
+    },
+    "Speech recognition isn’t available for this language right now." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตอนนี้ใช้การรู้จำเสียงภาษานี้ไม่ได้"
+          }
+        }
+      }
+    },
+    "Spot %lld" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จุดที่ %lld"
+          }
+        }
+      }
+    },
+    "Spotlight (search and open apps)" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spotlight (ค้นหาและเปิดแอป)"
+          }
+        }
+      }
+    },
+    "Start watching" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เริ่มเฝ้าดู"
+          }
+        }
+      }
+    },
+    "Starting the camera" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังเปิดกล้อง"
+          }
+        }
+      }
+    },
+    "Status" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สถานะ"
+          }
+        }
+      }
+    },
+    "Status unavailable" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ดูสถานะไม่ได้"
+          }
+        }
+      }
+    },
+    "Step %lld: %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ขั้นที่ %1$lld: %2$@"
+          }
+        }
+      }
+    },
+    "Stop all watches (%lld)" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หยุดเฝ้าดูทั้งหมด (%lld)"
+          }
+        }
+      }
+    },
+    "Stop listening" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หยุดฟัง"
+          }
+        }
+      }
+    },
+    "Streaming" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การส่งภาพ"
+          }
+        }
+      }
+    },
+    "Switch apps" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สลับแอป"
+          }
+        }
+      }
+    },
+    "TCP · Backup" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TCP · สำรอง"
+          }
+        }
+      }
+    },
+    "Tap + to send photos or files here from your iPhone." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Tap + to send photos or files here from your iPad."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Tap + to send photos or files here from your iPhone."
+                }
+              }
+            }
+          }
+        },
+        "th" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "แตะ + เพื่อส่งรูปหรือไฟล์จาก iPad มาไว้ที่นี่"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "แตะ + เพื่อส่งรูปหรือไฟล์จาก iPhone มาไว้ที่นี่"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Tap Unlock, then use Face ID" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แตะปลดล็อก แล้วสแกนหน้า"
+          }
+        }
+      }
+    },
+    "Tap a file to download it to Files › On My iPhone › Skyhand › From Mac. Use + to send photos or files to this folder on the Mac." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Tap a file to download it to Files › On My iPad › Skyhand › From Mac. Use + to send photos or files to this folder on the Mac."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Tap a file to download it to Files › On My iPhone › Skyhand › From Mac. Use + to send photos or files to this folder on the Mac."
+                }
+              }
+            }
+          }
+        },
+        "th" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "แตะไฟล์เพื่อดาวน์โหลดไปที่แอปไฟล์ › ใน iPad ของฉัน › Skyhand › From Mac ใช้ปุ่ม + เพื่อส่งรูปหรือไฟล์ไปโฟลเดอร์นี้บน Mac"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "แตะไฟล์เพื่อดาวน์โหลดไปที่แอปไฟล์ › ใน iPhone ของฉัน › Skyhand › From Mac ใช้ปุ่ม + เพื่อส่งรูปหรือไฟล์ไปโฟลเดอร์นี้บน Mac"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Tap anywhere to click there. Drag to drag and drop. Touch and hold to right-click." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แตะตรงไหนคลิกตรงนั้น ลากเพื่อลากวาง กดค้างเพื่อคลิกขวา"
+          }
+        }
+      }
+    },
+    "Tap to connect" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แตะเพื่อเชื่อมต่อ"
+          }
+        }
+      }
+    },
+    "Text" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ข้อความ"
+          }
+        }
+      }
+    },
+    "Text copied" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คัดลอกข้อความแล้ว"
+          }
+        }
+      }
+    },
+    "Text is typed wherever the cursor is on the Mac." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ข้อความจะถูกพิมพ์ลงช่องที่เคอร์เซอร์อยู่บน Mac"
+          }
+        }
+      }
+    },
+    "Text or command" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ข้อความหรือคำสั่ง"
+          }
+        }
+      }
+    },
+    "Text sent to the Mac clipboard. Press ⌘V." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่งข้อความไปคลิปบอร์ด Mac แล้ว กด ⌘V"
+          }
+        }
+      }
+    },
+    "Text to type on the Mac" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พิมพ์ข้อความที่จะใส่ลง Mac"
+          }
+        }
+      }
+    },
+    "Thai" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไทย"
+          }
+        }
+      }
+    },
+    "That didn't work" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยังไม่สำเร็จ"
+          }
+        }
+      }
+    },
+    "That's not a Skyhand pairing link. Open a new pairing code on your Mac and copy its link again." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "นี่ไม่ใช่ลิงก์จับคู่ของ Skyhand เปิดรหัสจับคู่ใหม่บน Mac แล้วคัดลอกลิงก์อีกครั้ง"
+          }
+        }
+      }
+    },
+    "The Mac declined the request: %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac ไม่ยอมรับคำขอ: %@"
+          }
+        }
+      }
+    },
+    "The Mac didn’t respond. Try sending again." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac ไม่ตอบ ลองส่งอีกครั้ง"
+          }
+        }
+      }
+    },
+    "The Mac didn’t send a list of apps. Pull down or tap Refresh to ask again." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac ยังไม่ได้ส่งรายชื่อแอปมา ดึงหน้าลงหรือแตะรีเฟรชเพื่อขอใหม่"
+          }
+        }
+      }
+    },
+    "The Mac isn't responding" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac ไม่ตอบสนอง"
+          }
+        }
+      }
+    },
+    "The Mac’s key has changed. If you just reinstalled Skyhand, pair again. If not, another device may be pretending to be your Mac." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กุญแจของ Mac เปลี่ยนไป ถ้าเพิ่งติดตั้ง Skyhand ใหม่ให้จับคู่อีกครั้ง ถ้าไม่ใช่ อาจมีเครื่องอื่นปลอมตัวเป็น Mac ของคุณ"
+          }
+        }
+      }
+    },
+    "The app and the Mac are on different versions. Update both." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เวอร์ชันของแอปกับ Mac ไม่ตรงกัน อัปเดตทั้งสองฝั่ง"
+          }
+        }
+      }
+    },
+    "The capture has no readable text. The image may still have what you need." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ภาพที่แคปไม่มีข้อความที่อ่านได้ ลองดูในรูปภาพแทน"
+          }
+        }
+      }
+    },
+    "The clipboard is empty. On your Mac, click “Copy link” in the pairing window, then try again." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คลิปบอร์ดว่าง บน Mac คลิก “คัดลอกลิงก์” ในหน้าต่างจับคู่ แล้วลองอีกครั้ง"
+          }
+        }
+      }
+    },
+    "The image couldn't be put together. Try a long capture again." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ต่อภาพไม่สำเร็จ ลองแคปยาวอีกครั้ง"
+          }
+        }
+      }
+    },
+    "The pairing code is wrong or has expired. Open a new QR code from the menu on the Mac." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รหัสจับคู่ผิดหรือหมดอายุ เปิด QR ใหม่จากเมนูบน Mac"
+          }
+        }
+      }
+    },
+    "The password stays on this iPhone only, and Face ID is required each time it's used." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "The password stays on this iPad only, and Face ID is required each time it's used."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "The password stays on this iPhone only, and Face ID is required each time it's used."
+                }
+              }
+            }
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รหัสจำไว้ในมือถือเครื่องนี้เท่านั้น ต้องสแกนหน้าทุกครั้งที่ใช้"
+          }
+        }
+      }
+    },
+    "This app’s windows" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หน้าต่างของแอปนี้"
+          }
+        }
+      }
+    },
+    "This device can't scan codes" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เครื่องนี้สแกนรหัสไม่ได้"
+          }
+        }
+      }
+    },
+    "This folder is empty" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "โฟลเดอร์นี้ว่าง"
+          }
+        }
+      }
+    },
+    "Through Skyhand Wind" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ผ่านSkyhand Wind"
+          }
+        }
+      }
+    },
+    "Touch and hold an item to delete it or have it press Enter." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แตะค้างที่รายการเพื่อลบ หรือตั้งให้กด Enter ต่อท้าย"
+          }
+        }
+      }
+    },
+    "Touches go straight to your Mac." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การแตะจะส่งตรงไปที่ Mac"
+          }
+        }
+      }
+    },
+    "Trackpad" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trackpad"
+          }
+        }
+      }
+    },
+    "Transfers" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การโอนไฟล์"
+          }
+        }
+      }
+    },
+    "Translate" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แปล"
+          }
+        }
+      }
+    },
+    "Try again" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลองอีกครั้ง"
+          }
+        }
+      }
+    },
+    "Turn off Mac audio" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปิดเสียงจาก Mac"
+          }
+        }
+      }
+    },
+    "Turn on Camera for Skyhand in Settings to scan the code. Or copy the link on your Mac and paste it below." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดสิทธิ์กล้องให้ Skyhand ในการตั้งค่าเพื่อสแกนรหัส หรือคัดลอกลิงก์บน Mac แล้ววางด้านล่างนี้"
+          }
+        }
+      }
+    },
+    "Turn on Mac audio" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดเสียงจาก Mac"
+          }
+        }
+      }
+    },
+    "Type + Enter" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พิมพ์ + Enter"
+          }
+        }
+      }
+    },
+    "Type into a field on the Mac" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พิมพ์ลงช่องบน Mac"
+          }
+        }
+      }
+    },
+    "Type on Mac" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พิมพ์ลง Mac"
+          }
+        }
+      }
+    },
+    "Type or paste from iPhone" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Type or paste from iPad"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Type or paste from iPhone"
+                }
+              }
+            }
+          }
+        },
+        "th" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "พิมพ์ หรือวางจาก iPad"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "พิมพ์ หรือวางจาก iPhone"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Type or speak" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พิมพ์หรือพูด"
+          }
+        }
+      }
+    },
+    "Type, or tap the mic and speak…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พิมพ์ หรือแตะไมค์แล้วพูด…"
+          }
+        }
+      }
+    },
+    "Typed" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พิมพ์แล้ว"
+          }
+        }
+      }
+    },
+    "Typed and pressed Enter" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พิมพ์และกด Enter แล้ว"
+          }
+        }
+      }
+    },
+    "Typed straight into the selected field on the Mac. It never touches the clipboard, isn’t shown on screen or logged, and is sent encrypted. Use it for sudo, API keys, tokens or .env files." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พิมพ์ลงช่องที่เลือกบน Mac โดยตรง ไม่ผ่านคลิปบอร์ด ไม่แสดงบนจอ ไม่บันทึก log และส่งแบบเข้ารหัส ใช้กับ sudo, API key, token หรือ .env"
+          }
+        }
+      }
+    },
+    "UDP · Fastest" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "UDP · เร็วที่สุด"
+          }
+        }
+      }
+    },
+    "Undo ⌘Z" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เลิกทำ ⌘Z"
+          }
+        }
+      }
+    },
+    "Unlock" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปลดล็อก"
+          }
+        }
+      }
+    },
+    "Unlock %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปลดล็อก %@"
+          }
+        }
+      }
+    },
+    "Unlocking…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังปลดล็อก…"
+          }
+        }
+      }
+    },
+    "Unmute" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดเสียง"
+          }
+        }
+      }
+    },
+    "Unsaved work may be lost. The Mac will be back in 1–2 minutes, then you can unlock it from here." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "งานที่ยังไม่เซฟอาจหาย เครื่องจะกลับมาใน 1–2 นาที แล้วกดปลดล็อกจากแอปได้เลย"
+          }
+        }
+      }
+    },
+    "Up arrow" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลูกศรขึ้น"
+          }
+        }
+      }
+    },
+    "Up to %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ขึ้นไปที่ %@"
+          }
+        }
+      }
+    },
+    "Upload" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อัปโหลด"
+          }
+        }
+      }
+    },
+    "Uptime" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดเครื่องมาแล้ว"
+          }
+        }
+      }
+    },
+    "Use Skyhand Wind when a direct connection fails" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ใช้Skyhand Wind เมื่อต่อตรงไม่ได้"
+          }
+        }
+      }
+    },
+    "Use away from home" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ใช้นอกบ้าน"
+          }
+        }
+      }
+    },
+    "Use it again from the floating button to watch, copy text, or take a long capture in one tap." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ใช้ซ้ำได้จากปุ่มลอย ทั้งเฝ้าดู คัดลอกข้อความ หรือแคปยาว ได้ในแตะเดียว"
+          }
+        }
+      }
+    },
+    "Use your Mac from your iPhone, at home or away." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Use your Mac from your iPad, at home or away."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Use your Mac from your iPhone, at home or away."
+                }
+              }
+            }
+          }
+        },
+        "th" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "ใช้ Mac จาก iPad ได้ทั้งในบ้านและนอกบ้าน"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "ใช้ Mac จาก iPhone ได้ทั้งในบ้านและนอกบ้าน"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Using Skyhand away from home" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ใช้ Skyhand นอกบ้าน"
+          }
+        }
+      }
+    },
+    "Verification code" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รหัสยืนยัน (OTP)"
+          }
+        }
+      }
+    },
+    "Volume" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เสียง"
+          }
+        }
+      }
+    },
+    "Volume down" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เสียงเบาลง"
+          }
+        }
+      }
+    },
+    "Volume up" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เสียงดังขึ้น"
+          }
+        }
+      }
+    },
+    "Watch" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เฝ้าดู"
+          }
+        }
+      }
+    },
+    "Watch for \"%@\"" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เฝ้าดูจนเจอ \"%@\""
+          }
+        }
+      }
+    },
+    "Watch for changes" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เฝ้าดู แจ้งเมื่อเปลี่ยน"
+          }
+        }
+      }
+    },
+    "Watch this area" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เฝ้าดูส่วนนี้"
+          }
+        }
+      }
+    },
+    "Watched area" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่วนที่เฝ้าดู"
+          }
+        }
+      }
+    },
+    "Watching %@. You’ll be notified when it changes." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังเฝ้าดู %@ จะแจ้งเมื่อมีการเปลี่ยนแปลง"
+          }
+        }
+      }
+    },
+    "Watching %@. You’ll be notified when “%@” appears." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังเฝ้าดู %1$@ จะแจ้งเมื่อเจอ “%2$@”"
+          }
+        }
+      }
+    },
+    "Welcome to Skyhand" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยินดีต้อนรับสู่ Skyhand"
+          }
+        }
+      }
+    },
+    "Window names are hidden. On the Mac, choose “Allow mouse and keyboard control” in the Skyhand menu." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยังไม่เห็นชื่อหน้าต่าง บน Mac เลือก “อนุญาตให้ควบคุมเมาส์และคีย์บอร์ด” ในเมนู Skyhand"
+          }
+        }
+      }
+    },
+    "Words appear" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เจอคำที่กำหนด"
+          }
+        }
+      }
+    },
+    "Words to watch for" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คำที่รอ"
+          }
+        }
+      }
+    },
+    "You can unlock it again from this app." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปลดล็อกกลับได้จากแอปนี้"
+          }
+        }
+      }
+    },
+    "You won’t be able to connect from your iPhone until someone wakes the Mac." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "You won’t be able to connect from your iPad until someone wakes the Mac."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "You won’t be able to connect from your iPhone until someone wakes the Mac."
+                }
+              }
+            }
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พักเครื่องแล้วจะต่อจากมือถือไม่ได้ จนกว่าจะมีคนปลุกที่เครื่อง"
+          }
+        }
+      }
+    },
+    "You'll need to pair it again to use it." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ถ้าจะใช้อีกต้องจับคู่ใหม่"
+          }
+        }
+      }
+    },
+    "Your Mac reads the text in this area each time it changes and lets you know when any of these words appears. Separate words with commas." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac จะอ่านข้อความในส่วนนี้ทุกครั้งที่ภาพเปลี่ยน แล้วแจ้งเมื่อเจอคำใดคำหนึ่ง คั่นแต่ละคำด้วยจุลภาค (,)"
+          }
+        }
+      }
+    },
+    "Your Macs" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac ของคุณ"
+          }
+        }
+      }
+    },
+    "You’ll be notified when this area changes and settles, along with the text in it." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แจ้งเมื่อส่วนนี้เปลี่ยนแล้วนิ่ง พร้อมข้อความในส่วนนั้น"
+          }
+        }
+      }
+    },
+    "Zoom here" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ซูมตรงนี้"
+          }
+        }
+      }
+    },
+    "battery %lld%%" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แบต %lld%%"
+          }
+        }
+      }
+    },
+    "direct" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แตะตรงจุด"
+          }
+        }
+      }
+    },
+    "e.g. Build succeeded, error" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เช่น Build succeeded, error"
+          }
+        }
+      }
+    },
+    "iPhone NAT: easy" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "iPad NAT: easy"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "iPhone NAT: easy"
+                }
+              }
+            }
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NAT มือถือ: ง่าย"
+          }
+        }
+      }
+    },
+    "iPhone NAT: hard (port changes per destination)" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "iPad NAT: hard (port changes per destination)"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "iPhone NAT: hard (port changes per destination)"
+                }
+              }
+            }
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NAT มือถือ: ยาก (พอร์ตเปลี่ยนตามปลายทาง)"
+          }
+        }
+      }
+    },
+    "iPhone NAT: unknown" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "iPad NAT: unknown"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "iPhone NAT: unknown"
+                }
+              }
+            }
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NAT มือถือ: ตรวจไม่ได้"
+          }
+        }
+      }
+    },
+    "iPhone NAT: very hard (IP changes per destination)" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "device" : {
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "iPad NAT: very hard (IP changes per destination)"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "iPhone NAT: very hard (IP changes per destination)"
+                }
+              }
+            }
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NAT มือถือ: ยากมาก (IP เปลี่ยนตามปลายทาง)"
+          }
+        }
+      }
+    },
+    "this Mac's key is missing. Pair it again." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่มีกุญแจของ Mac เครื่องนี้ จับคู่ใหม่อีกครั้ง"
+          }
+        }
+      }
+    },
+    "trackpad" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แทร็กแพด"
+          }
+        }
+      }
+    },
+    "via Skyhand" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ผ่าน Skyhand"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

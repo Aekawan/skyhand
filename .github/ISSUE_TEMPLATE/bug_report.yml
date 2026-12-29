@@ -1,0 +1,91 @@
+name: Bug report
+description: Something in Skyhand does not work as expected.
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug.
+        **Security problems must not be reported here.** Follow SECURITY.md in this repository instead.
+        Please remove personal details (IP addresses, host names, Team IDs, user names) from logs before pasting.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: A clear description of the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Pair the phone with the Mac
+        2. Open ...
+        3. Tap ...
+    validations:
+      required: true
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      multiple: true
+      options:
+        - Mac host (menu bar app)
+        - iPhone / iPad app
+        - Widget or Siri
+        - Unlock helper
+        - Relay
+        - Build scripts / CI
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: path
+    attributes:
+      label: Connection path
+      description: Shown in the app's stats chip.
+      options:
+        - Same Wi-Fi
+        - Tailscale
+        - Direct over the internet
+        - Relay
+        - Not sure / not relevant
+  - type: input
+    id: kite-version
+    attributes:
+      label: Skyhand version or commit
+      placeholder: "0.1.0 or a commit hash"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and Mac model
+      placeholder: "macOS 15.2, Apple silicon"
+  - type: input
+    id: ios
+    attributes:
+      label: iOS version and device
+      placeholder: "iOS 18.2, iPhone"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Relevant lines from ~/Library/Logs/Skyhand/host.log, /Library/Logs/Skyhand-helper.log or the relay journal, with personal details removed.
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and this is not a duplicate.
+          required: true
+        - label: This is not a security vulnerability.
+          required: true

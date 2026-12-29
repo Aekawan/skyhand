@@ -1,0 +1,16 @@
+// Defaults for anyone building Skyhand. Put your own values in Config/Local.xcconfig (not committed);
+// see Config/Local.example.xcconfig.
+DEVELOPMENT_TEAM =
+SKYHAND_BUNDLE_ID = com.example.skyhand
+// A bundle id the app had before, if any: its pairing is carried over (iOS/Skyhand/LegacyMigration.swift).
+// The default names a Keychain group nothing uses.
+SKYHAND_PREVIOUS_BUNDLE_ID = $(SKYHAND_BUNDLE_ID).previous
+SKYHAND_RELAY_FALLBACK =
+// The relay's newer name for the same server; used once its DNS record exists (see relay/README.md).
+SKYHAND_RELAY_ADDRESS =
+// Where the privacy policy (docs/PRIVACY.md) is published; shown next to the Pro offer.
+SKYHAND_PRIVACY_URL =
+// The relay's TLS key pins (scripts/relay-tls-keys.sh prints them). Empty: plain relay protocol only.
+// Note: a value containing "//" would be cut here (xcconfig comment); run the script again for new keys.
+SKYHAND_RELAY_PINS =
+#include? "Local.xcconfig"

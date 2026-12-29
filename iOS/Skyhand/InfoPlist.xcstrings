@@ -1,0 +1,86 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "CFBundleDisplayName": {
+      "localizations": {
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skyhand"
+          }
+        }
+      }
+    },
+    "NSCameraUsageDescription": {
+      "localizations": {
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skyhand ใช้กล้องเพื่อสแกนรหัสจับคู่ที่แสดงบน Mac"
+          }
+        }
+      }
+    },
+    "NSFaceIDUsageDescription": {
+      "localizations": {
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skyhand ขอ Face ID ตอนเปิดแอป เพื่อไม่ให้คนอื่นที่ถือ iPhone ของคุณคุม Mac ได้ และก่อนส่งรหัสผ่านไปปลดล็อก Mac"
+          }
+        }
+      }
+    },
+    "NSLocalNetworkUsageDescription": {
+      "localizations": {
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skyhand เชื่อมต่อกับ Mac โดยตรงเพื่อแสดงหน้าจอ และส่งการใช้เมาส์และคีย์บอร์ด"
+          }
+        }
+      }
+    },
+    "NSMicrophoneUsageDescription": {
+      "localizations": {
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skyhand ใช้ไมโครโฟนเพื่อแปลงเสียงพูดเป็นข้อความแล้วพิมพ์ลง Mac"
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryAddUsageDescription": {
+      "localizations": {
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skyhand บันทึกภาพส่วนของจอ Mac ที่คุณเลือกลงในแอปรูปภาพ"
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryUsageDescription": {
+      "localizations": {
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skyhand ส่งรูปที่คุณเลือกไปยัง Mac"
+          }
+        }
+      }
+    },
+    "NSSpeechRecognitionUsageDescription": {
+      "localizations": {
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skyhand แปลงเสียงพูด (ไทยหรืออังกฤษ) เป็นข้อความเพื่อพิมพ์ลง Mac"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

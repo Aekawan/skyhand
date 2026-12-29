@@ -1,0 +1,2676 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ changed" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ เปลี่ยนแล้ว"
+          }
+        }
+      }
+    },
+    "%@ is allowed" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อนุญาต %@ แล้ว"
+          }
+        }
+      }
+    },
+    "%@ is removed from this Mac and from this Mac's entry in iCloud, so this Mac disappears from that device. To use it again, add this Mac in Skyhand on the device and allow it here." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ จะถูกลบออกจาก Mac เครื่องนี้ และออกจากข้อมูลของ Mac เครื่องนี้ใน iCloud ด้วย Mac เครื่องนี้จึงหายไปจากอุปกรณ์นั้น ถ้าจะใช้อีก ให้เพิ่ม Mac เครื่องนี้ใน Skyhand บนอุปกรณ์ แล้วกดอนุญาตที่นี่"
+          }
+        }
+      }
+    },
+    "%@ will need to scan a new QR code before it can connect again." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ จะต้องสแกน QR code ใหม่ก่อนจึงจะเชื่อมต่อได้อีก"
+          }
+        }
+      }
+    },
+    "About" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เกี่ยวกับ"
+          }
+        }
+      }
+    },
+    "Accessibility" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การช่วยการเข้าถึง"
+          }
+        }
+      }
+    },
+    "Address" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ที่อยู่"
+          }
+        }
+      }
+    },
+    "Addresses and keys" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ที่อยู่และกุญแจ"
+          }
+        }
+      }
+    },
+    "Advanced" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ขั้นสูง"
+          }
+        }
+      }
+    },
+    "Allow" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อนุญาต"
+          }
+        }
+      }
+    },
+    "Allow mouse and keyboard control…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ให้สิทธิ์ควบคุมเมาส์และคีย์บอร์ด…"
+          }
+        }
+      }
+    },
+    "Allow screen recording…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ให้สิทธิ์บันทึกหน้าจอ…"
+          }
+        }
+      }
+    },
+    "Allow “%@” to control this Mac?" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อนุญาตให้ “%@” ควบคุม Mac เครื่องนี้ไหม"
+          }
+        }
+      }
+    },
+    "Allowed" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อนุญาตแล้ว"
+          }
+        }
+      }
+    },
+    "Allow…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อนุญาต…"
+          }
+        }
+      }
+    },
+    "Already unlocking" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังปลดล็อกอยู่"
+          }
+        }
+      }
+    },
+    "Also reopens Skyhand if it stops responding" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "และเปิด Skyhand ใหม่เองถ้าค้าง"
+          }
+        }
+      }
+    },
+    "Apple Account" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บัญชี Apple"
+          }
+        }
+      }
+    },
+    "Available when Skyhand runs as the app from your Applications folder." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ใช้ได้เมื่อเปิด Skyhand เป็นแอปจากโฟลเดอร์ Applications"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยกเลิก"
+          }
+        }
+      }
+    },
+    "Check for Updates…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตรวจหาเวอร์ชันใหม่…"
+          }
+        }
+      }
+    },
+    "Check for updates automatically" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตรวจหาเวอร์ชันใหม่อัตโนมัติ"
+          }
+        }
+      }
+    },
+    "Checking password…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังตรวจรหัส…"
+          }
+        }
+      }
+    },
+    "Checking…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังตรวจสอบ…"
+          }
+        }
+      }
+    },
+    "Clipboard" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คลิปบอร์ด"
+          }
+        }
+      }
+    },
+    "Clipboard sync" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ซิงก์คลิปบอร์ด"
+          }
+        }
+      }
+    },
+    "Close" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปิด"
+          }
+        }
+      }
+    },
+    "Command" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คำสั่ง"
+          }
+        }
+      }
+    },
+    "Connect" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เชื่อม"
+          }
+        }
+      }
+    },
+    "Connect on the same Wi-Fi or directly over the internet" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ต่อผ่าน Wi-Fi เดียวกัน หรือต่อตรงผ่านอินเทอร์เน็ต"
+          }
+        }
+      }
+    },
+    "Connected" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เชื่อมต่ออยู่"
+          }
+        }
+      }
+    },
+    "Connection" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การเชื่อมต่อ"
+          }
+        }
+      }
+    },
+    "Connection closed" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การเชื่อมต่อถูกปิด"
+          }
+        }
+      }
+    },
+    "Copied. With Universal Clipboard on, you can paste it in Skyhand on iPhone." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คัดลอกแล้ว ถ้าเปิด Universal Clipboard ไว้ วางในแอป Skyhand บน iPhone ได้เลย"
+          }
+        }
+      }
+    },
+    "Copy" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คัดลอก"
+          }
+        }
+      }
+    },
+    "Copy key" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คัดลอกกุญแจ"
+          }
+        }
+      }
+    },
+    "Copy link (paste it in the app)" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คัดลอกลิงก์ (วางในแอปได้)"
+          }
+        }
+      }
+    },
+    "Couldn't convert the image" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แปลงรูปไม่ได้"
+          }
+        }
+      }
+    },
+    "Couldn't create a file in %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สร้างไฟล์ใน %@ ไม่ได้"
+          }
+        }
+      }
+    },
+    "Couldn't find the user account name" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่พบชื่อบัญชีผู้ใช้"
+          }
+        }
+      }
+    },
+    "Couldn't install the helper: %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ติดตั้งตัวช่วยไม่สำเร็จ: %@"
+          }
+        }
+      }
+    },
+    "Couldn't open the folder: %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดโฟลเดอร์ไม่ได้: %@"
+          }
+        }
+      }
+    },
+    "Couldn't reach the unlock helper (%@). Is it installed on the Mac?" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ต่อตัวปลดล็อกไม่ได้ (%@) ติดตั้งตัวปลดล็อกบน Mac แล้วหรือยัง"
+          }
+        }
+      }
+    },
+    "Couldn't restart. The password may be wrong." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รีสตาร์ทไม่ได้ รหัสอาจผิด"
+          }
+        }
+      }
+    },
+    "Couldn't set Skyhand to open at login" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตั้งให้ Skyhand เปิดเองเมื่อเข้าสู่ระบบไม่สำเร็จ"
+          }
+        }
+      }
+    },
+    "Couldn't stitch the images" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ต่อภาพไม่ได้"
+          }
+        }
+      }
+    },
+    "Couldn't type the password" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พิมพ์รหัสไม่ได้"
+          }
+        }
+      }
+    },
+    "Couldn't unlock: %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปลดล็อกไม่ได้: %@"
+          }
+        }
+      }
+    },
+    "Couldn't use the Keychain (%@)" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ใช้พวงกุญแจไม่ได้ (%@)"
+          }
+        }
+      }
+    },
+    "Couldn't verify Skyhand on the Mac" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตรวจสอบ Skyhand บน Mac ไม่ผ่าน"
+          }
+        }
+      }
+    },
+    "Curtain" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ม่านปิดจอ"
+          }
+        }
+      }
+    },
+    "Development build" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รุ่นสำหรับพัฒนา"
+          }
+        }
+      }
+    },
+    "Devices" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อุปกรณ์"
+          }
+        }
+      }
+    },
+    "Direct connections give the sharpest picture. Through Skyhand Wind, video is limited to keep it smooth." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ต่อตรงจะได้ภาพคมที่สุด ถ้าต่อผ่านSkyhand Wind ภาพจะถูกจำกัดเพื่อให้ลื่นไหล"
+          }
+        }
+      }
+    },
+    "Direct over the internet" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ต่อตรงผ่านอินเทอร์เน็ต"
+          }
+        }
+      }
+    },
+    "Direct · Same Wi-Fi" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ต่อตรง · Wi-Fi เดียวกัน"
+          }
+        }
+      }
+    },
+    "Disconnect" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยกเลิกการเชื่อม"
+          }
+        }
+      }
+    },
+    "Disconnect %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตัดการเชื่อมต่อ %@"
+          }
+        }
+      }
+    },
+    "Disconnect all and pause remote access" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตัดทั้งหมดและหยุดรับการเชื่อมต่อ"
+          }
+        }
+      }
+    },
+    "Disconnected on the Mac." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ถูกตัดการเชื่อมต่อจาก Mac"
+          }
+        }
+      }
+    },
+    "Display %lld" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จอ %lld"
+          }
+        }
+      }
+    },
+    "Display not found" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่พบจอนี้"
+          }
+        }
+      }
+    },
+    "Don't Allow" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่อนุญาต"
+          }
+        }
+      }
+    },
+    "Done" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เสร็จ"
+          }
+        }
+      }
+    },
+    "Done. You can close System Settings." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เรียบร้อย ปิดหน้าการตั้งค่าระบบได้เลย"
+          }
+        }
+      }
+    },
+    "Downloads › Skyhand" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Downloads › Skyhand"
+          }
+        }
+      }
+    },
+    "Drag into the list in System Settings" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลากไปวางในรายการในการตั้งค่าระบบ"
+          }
+        }
+      }
+    },
+    "Ends every connection and refuses new ones, even from paired devices, until you resume here." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตัดการเชื่อมต่อทั้งหมด และไม่รับการเชื่อมต่อใหม่ แม้จากอุปกรณ์ที่จับคู่ไว้ จนกว่าจะเปิดอีกครั้งที่นี่"
+          }
+        }
+      }
+    },
+    "Enter the login password for %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ใส่รหัสผ่านเข้าเครื่องของ %@"
+          }
+        }
+      }
+    },
+    "Everything iPhone needs is on. You can change these any time in Skyhand Settings." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดครบทุกอย่างที่ iPhone ต้องใช้แล้ว เปลี่ยนได้ทุกเมื่อในการตั้งค่า Skyhand"
+          }
+        }
+      }
+    },
+    "Expired. Close this and choose Pair a new device again." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หมดเวลาแล้ว ปิดหน้านี้แล้วเลือกจับคู่อุปกรณ์ใหม่อีกครั้ง"
+          }
+        }
+      }
+    },
+    "Expires in %lld:%@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เหลือเวลา %1$lld:%2$@"
+          }
+        }
+      }
+    },
+    "FileVault" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FileVault"
+          }
+        }
+      }
+    },
+    "Files" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไฟล์"
+          }
+        }
+      }
+    },
+    "Files from iPhone" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไฟล์จาก iPhone"
+          }
+        }
+      }
+    },
+    "Find **%@** in the list and turn on its switch, on the right." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หา **%@** ในรายการ แล้วเปิดสวิตช์ที่อยู่ทางขวา"
+          }
+        }
+      }
+    },
+    "Folders can't be copied. Use Files in the app instead." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คัดลอกโฟลเดอร์ไม่ได้ ใช้หน้าไฟล์ในแอปแทน"
+          }
+        }
+      }
+    },
+    "Found \"%@\" · %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เจอ \"%1$@\" · %2$@"
+          }
+        }
+      }
+    },
+    "Full Disk Access" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การเข้าถึงดิสก์เต็มรูปแบบ"
+          }
+        }
+      }
+    },
+    "General" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ทั่วไป"
+          }
+        }
+      }
+    },
+    "Helper installed." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ติดตั้งตัวช่วยแล้ว"
+          }
+        }
+      }
+    },
+    "I'm pairing my own device" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ฉันกำลังจับคู่อุปกรณ์ของตัวเอง"
+          }
+        }
+      }
+    },
+    "IPv6" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "IPv6"
+          }
+        }
+      }
+    },
+    "IPv6 · Direct from cellular if your router allows it" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "IPv6 · ต่อตรงจากเน็ตมือถือได้ถ้าเราเตอร์รองรับ"
+          }
+        }
+      }
+    },
+    "If macOS asks, choose **Quit & Reopen**. Skyhand opens again by itself." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ถ้า macOS ถาม ให้เลือก **ออกและเปิดใหม่** แล้ว Skyhand จะเปิดกลับมาเอง"
+          }
+        }
+      }
+    },
+    "In your iCloud Keychain" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อยู่ในพวงกุญแจ iCloud ของคุณ"
+          }
+        }
+      }
+    },
+    "Incorrect password. After 3 tries, wait 30 seconds." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รหัสไม่ถูกต้อง ผิดครบ 3 ครั้งต้องรอ 30 วินาที"
+          }
+        }
+      }
+    },
+    "Install helper…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ติดตั้งตัวช่วย…"
+          }
+        }
+      }
+    },
+    "Installed" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ติดตั้งแล้ว"
+          }
+        }
+      }
+    },
+    "Installed, not running" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ติดตั้งแล้ว แต่ไม่ได้ทำงาน"
+          }
+        }
+      }
+    },
+    "Installing asks for an administrator password in a macOS dialog." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การติดตั้งจะขอรหัสผ่านผู้ดูแลระบบผ่านหน้าต่างของ macOS"
+          }
+        }
+      }
+    },
+    "Is someone helping you over the phone?" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "มีใครโทรมาช่วยคุณอยู่หรือเปล่า"
+          }
+        }
+      }
+    },
+    "Keep Mac awake" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กันเครื่องหลับ"
+          }
+        }
+      }
+    },
+    "Key %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กุญแจ %@"
+          }
+        }
+      }
+    },
+    "Language" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ภาษา"
+          }
+        }
+      }
+    },
+    "Language & Region…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ภาษาและภูมิภาค…"
+          }
+        }
+      }
+    },
+    "Last used %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ใช้ล่าสุด %@"
+          }
+        }
+      }
+    },
+    "Later" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไว้ทีหลัง"
+          }
+        }
+      }
+    },
+    "Let Skyhand work on this Mac" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อนุญาตให้ Skyhand ทำงานบน Mac เครื่องนี้"
+          }
+        }
+      }
+    },
+    "Lets iPhone browse every folder without macOS asking on this screen, where nobody may be to answer." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ให้ iPhone เปิดดูได้ทุกโฟลเดอร์ โดย macOS ไม่ต้องถามบนจอนี้ ซึ่งตอนนั้นอาจไม่มีใครอยู่ตอบ"
+          }
+        }
+      }
+    },
+    "Lets iPhone move the mouse, click and type on this Mac." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ให้ iPhone ขยับเมาส์ คลิก และพิมพ์บน Mac เครื่องนี้ได้"
+          }
+        }
+      }
+    },
+    "Listening on" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รอรับการเชื่อมต่อที่"
+          }
+        }
+      }
+    },
+    "Lock Mac when iPhone disconnects" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ล็อก Mac เมื่อ iPhone ตัดการเชื่อมต่อ"
+          }
+        }
+      }
+    },
+    "Locks right away when you disconnect on iPhone. If the connection drops, locks after 2 minutes without reconnecting." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ล็อกทันทีเมื่อกดตัดการเชื่อมต่อบน iPhone ถ้าสัญญาณหลุดจะล็อกเมื่อไม่ต่อกลับภายใน 2 นาที"
+          }
+        }
+      }
+    },
+    "Mac password" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รหัสผ่าน Mac"
+          }
+        }
+      }
+    },
+    "Mac: %@\nAddress: %@\nKey: %@\nWorks once, within 10 minutes" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac: %1$@\nที่อยู่: %2$@\nกุญแจ: %3$@\nใช้ได้ครั้งเดียว ภายใน 10 นาที"
+          }
+        }
+      }
+    },
+    "Matches the key iPhone shows when pairing" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตรงกับที่ iPhone แสดงตอนจับคู่"
+          }
+        }
+      }
+    },
+    "Matches the latest Skyhand build" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตรงกับ Skyhand รุ่นล่าสุด"
+          }
+        }
+      }
+    },
+    "Menu bar" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แถบเมนู"
+          }
+        }
+      }
+    },
+    "Never connected" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยังไม่เคยเชื่อมต่อ"
+          }
+        }
+      }
+    },
+    "Never share this code or link with anyone. Whoever scans it can control this Mac." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ห้ามส่งโค้ดหรือลิงก์นี้ให้ใคร ใครสแกนได้จะควบคุม Mac เครื่องนี้ได้"
+          }
+        }
+      }
+    },
+    "No devices yet" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยังไม่มีอุปกรณ์"
+          }
+        }
+      }
+    },
+    "No paired devices" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยังไม่มีอุปกรณ์ที่จับคู่"
+          }
+        }
+      }
+    },
+    "No password set" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยังไม่ได้ตั้งรหัสผ่าน"
+          }
+        }
+      }
+    },
+    "Not allowed" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยังไม่อนุญาต"
+          }
+        }
+      }
+    },
+    "Not available" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ใช้ไม่ได้"
+          }
+        }
+      }
+    },
+    "Not available: this copy of Skyhand isn't signed for iCloud Keychain" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ใช้ไม่ได้: Skyhand ชุดนี้ไม่ได้เซ็นให้ใช้พวงกุญแจ iCloud"
+          }
+        }
+      }
+    },
+    "Not enough free space on the Mac." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พื้นที่ว่างบน Mac ไม่พอ"
+          }
+        }
+      }
+    },
+    "Not in the list? Drag this icon into the list." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่เจอในรายการ? ลากไอคอนนี้ไปวางในรายการ"
+          }
+        }
+      }
+    },
+    "Not installed" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยังไม่ได้ติดตั้ง"
+          }
+        }
+      }
+    },
+    "Not responding" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยังไม่ตอบ"
+          }
+        }
+      }
+    },
+    "Off" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปิด"
+          }
+        }
+      }
+    },
+    "Older than the latest Skyhand build" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เก่ากว่า Skyhand รุ่นล่าสุด"
+          }
+        }
+      }
+    },
+    "On" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิด"
+          }
+        }
+      }
+    },
+    "On while iPhone is connected" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดอยู่ขณะ iPhone เชื่อมต่อ"
+          }
+        }
+      }
+    },
+    "Open at login" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดเองเมื่อเข้าสู่ระบบ"
+          }
+        }
+      }
+    },
+    "Open log" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิด log"
+          }
+        }
+      }
+    },
+    "Open with %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดด้วย %@"
+          }
+        }
+      }
+    },
+    "Optional" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่บังคับ"
+          }
+        }
+      }
+    },
+    "Pair a device with Skyhand" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จับคู่อุปกรณ์กับ Skyhand"
+          }
+        }
+      }
+    },
+    "Pair a new device…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จับคู่อุปกรณ์ใหม่…"
+          }
+        }
+      }
+    },
+    "Pair a new iPhone…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จับคู่ iPhone เครื่องใหม่…"
+          }
+        }
+      }
+    },
+    "Pair your iPhone to reach this Mac from anywhere." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จับคู่ iPhone เพื่อเข้าถึง Mac เครื่องนี้ได้จากทุกที่"
+          }
+        }
+      }
+    },
+    "Paired %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จับคู่เมื่อ %@"
+          }
+        }
+      }
+    },
+    "Paired devices" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อุปกรณ์ที่จับคู่แล้ว"
+          }
+        }
+      }
+    },
+    "Paired through your Apple Account" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จับคู่ผ่านบัญชี Apple ของคุณ"
+          }
+        }
+      }
+    },
+    "Paired with %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จับคู่กับ %@ แล้ว"
+          }
+        }
+      }
+    },
+    "Paused" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หยุดชั่วคราว"
+          }
+        }
+      }
+    },
+    "Permissions" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สิทธิ์"
+          }
+        }
+      }
+    },
+    "Port" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พอร์ต"
+          }
+        }
+      }
+    },
+    "Port mapping" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การเปิดพอร์ต"
+          }
+        }
+      }
+    },
+    "Privacy" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ความเป็นส่วนตัว"
+          }
+        }
+      }
+    },
+    "Privacy & Security" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ความเป็นส่วนตัวและความปลอดภัย"
+          }
+        }
+      }
+    },
+    "Protocol" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "โปรโตคอล"
+          }
+        }
+      }
+    },
+    "Public address" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ที่อยู่สาธารณะ"
+          }
+        }
+      }
+    },
+    "Quit Skyhand" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ออกจาก Skyhand"
+          }
+        }
+      }
+    },
+    "Reachable away from home through Skyhand Wind" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ต่อจากนอกบ้านได้ผ่านSkyhand Wind"
+          }
+        }
+      }
+    },
+    "Reinstall helper…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ติดตั้งตัวช่วยใหม่…"
+          }
+        }
+      }
+    },
+    "Remote" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังถูกควบคุม"
+          }
+        }
+      }
+    },
+    "Reopen Skyhand" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิด Skyhand ใหม่"
+          }
+        }
+      }
+    },
+    "Required" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จำเป็น"
+          }
+        }
+      }
+    },
+    "Restarting" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังรีสตาร์ท"
+          }
+        }
+      }
+    },
+    "Restarting (skipping FileVault once)" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังรีสตาร์ท (ข้ามหน้า FileVault 1 ครั้ง)"
+          }
+        }
+      }
+    },
+    "Resume remote access" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดรับการเชื่อมต่ออีกครั้ง"
+          }
+        }
+      }
+    },
+    "Router" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เราเตอร์"
+          }
+        }
+      }
+    },
+    "Save" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บันทึก"
+          }
+        }
+      }
+    },
+    "Scan with Skyhand on iPhone or iPad" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สแกนด้วยแอป Skyhand บน iPhone หรือ iPad"
+          }
+        }
+      }
+    },
+    "Screen & System Audio Recording" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การบันทึกหน้าจอและเสียงระบบ"
+          }
+        }
+      }
+    },
+    "Screen Recording" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การบันทึกหน้าจอ"
+          }
+        }
+      }
+    },
+    "Screen Recording shows this screen on iPhone. Accessibility lets iPhone use the mouse and keyboard. Full Disk Access is optional: it lets iPhone browse every folder without macOS asking on this screen." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การบันทึกหน้าจอใช้แสดงหน้าจอนี้บน iPhone การช่วยการเข้าถึงให้ iPhone ใช้เมาส์และคีย์บอร์ด ส่วนการเข้าถึงดิสก์เต็มรูปแบบไม่บังคับ ช่วยให้ iPhone เปิดดูได้ทุกโฟลเดอร์โดย macOS ไม่ต้องถามบนจอนี้"
+          }
+        }
+      }
+    },
+    "Screen Sharing" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การแชร์หน้าจอ"
+          }
+        }
+      }
+    },
+    "Screen curtain" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ม่านปิดจอ"
+          }
+        }
+      }
+    },
+    "Screen hidden  ·  Click or press ⌃⌥⌘O to show it" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "จอถูกซ่อนอยู่  ·  คลิกหรือกด ⌃⌥⌘O เพื่อเปิดจอ"
+          }
+        }
+      }
+    },
+    "Scroll" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เลื่อน"
+          }
+        }
+      }
+    },
+    "Set up permissions…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตั้งค่าสิทธิ์…"
+          }
+        }
+      }
+    },
+    "Settings…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การตั้งค่า…"
+          }
+        }
+      }
+    },
+    "Show Mac screen" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดจอ Mac"
+          }
+        }
+      }
+    },
+    "Show data folder" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แสดงโฟลเดอร์ข้อมูล"
+          }
+        }
+      }
+    },
+    "Show log in Finder" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แสดง log ใน Finder"
+          }
+        }
+      }
+    },
+    "Show screen" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดจอ"
+          }
+        }
+      }
+    },
+    "Show the screen at the Mac" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดจอที่ Mac"
+          }
+        }
+      }
+    },
+    "Show this Mac on my Apple Account devices" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แสดง Mac เครื่องนี้บนอุปกรณ์ในบัญชี Apple ของฉัน"
+          }
+        }
+      }
+    },
+    "Shows a QR code to scan with Skyhand on iPhone. The code works once, for 10 minutes. Use it for a device on another Apple Account." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แสดง QR code ให้สแกนด้วยแอป Skyhand บน iPhone ใช้ได้ครั้งเดียว ภายใน 10 นาที ใช้กับอุปกรณ์ที่อยู่ในบัญชี Apple อื่น"
+          }
+        }
+      }
+    },
+    "Shows this screen and plays the Mac's sound on iPhone." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แสดงหน้าจอนี้และเล่นเสียงของ Mac บน iPhone"
+          }
+        }
+      }
+    },
+    "Skyhand Permissions" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สิทธิ์ของ Skyhand"
+          }
+        }
+      }
+    },
+    "Skyhand Settings" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การตั้งค่า Skyhand"
+          }
+        }
+      }
+    },
+    "Skyhand Wind" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skyhand Wind"
+          }
+        }
+      }
+    },
+    "Skyhand Wind isn't responding · Home connections still work" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skyhand Wind ยังไม่ตอบ · ต่อในบ้านได้ตามปกติ"
+          }
+        }
+      }
+    },
+    "Skyhand asks your router to open its port using PCP, NAT-PMP or UPnP, so iPhone can connect directly from more networks. If none works, turn on UPnP in your router's settings." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skyhand ขอให้เราเตอร์เปิดพอร์ตผ่าน PCP, NAT-PMP หรือ UPnP เพื่อให้ iPhone ต่อตรงได้จากเครือข่ายมากขึ้น ถ้าไม่ได้ผล ให้เปิด UPnP ในการตั้งค่าเราเตอร์"
+          }
+        }
+      }
+    },
+    "Skyhand follows your Mac's language. To choose a language for Skyhand only, add it under Applications in Language & Region." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skyhand ใช้ภาษาเดียวกับ Mac ถ้าต้องการให้ Skyhand ใช้ภาษาอื่น ให้เพิ่มไว้ในส่วนแอปพลิเคชันของภาษาและภูมิภาค"
+          }
+        }
+      }
+    },
+    "Skyhand is ready" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skyhand พร้อมใช้งานแล้ว"
+          }
+        }
+      }
+    },
+    "Skyhand isn't open on the Mac" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skyhand บน Mac ไม่ได้เปิดอยู่"
+          }
+        }
+      }
+    },
+    "Skyhand looks for a new version once a day and shows what changed. Nothing is installed until you choose to; Skyhand then closes for a moment and reopens." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skyhand ตรวจหาเวอร์ชันใหม่วันละครั้ง และแสดงให้ดูว่ามีอะไรเปลี่ยน จะติดตั้งก็ต่อเมื่อคุณเลือกเท่านั้น ระหว่างติดตั้ง Skyhand จะปิดไปครู่หนึ่งแล้วเปิดใหม่เอง"
+          }
+        }
+      }
+    },
+    "Skyhand needs Accessibility access on the Mac" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skyhand ต้องได้รับสิทธิ์ Accessibility บน Mac"
+          }
+        }
+      }
+    },
+    "Skyhand on an iPhone or iPad signed in to your Apple Account lists this Mac by itself, with no code to scan. This Mac's name, addresses and a pairing key are kept in your iCloud Keychain, where only your own devices can read them. The first time a device connects, this Mac asks you to allow it." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skyhand บน iPhone หรือ iPad ที่ใช้บัญชี Apple ของคุณจะแสดง Mac เครื่องนี้เอง ไม่ต้องสแกนโค้ด ชื่อ ที่อยู่ และกุญแจจับคู่ของ Mac เครื่องนี้เก็บในพวงกุญแจ iCloud ของคุณ ซึ่งมีแต่อุปกรณ์ของคุณที่อ่านได้ ครั้งแรกที่อุปกรณ์เชื่อมต่อ Mac เครื่องนี้จะถามให้คุณอนุญาตก่อน"
+          }
+        }
+      }
+    },
+    "Skyhand on the Mac doesn't have Accessibility access yet" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skyhand บน Mac ยังไม่มีสิทธิ์ Accessibility"
+          }
+        }
+      }
+    },
+    "Skyhand on the Mac isn't responding" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skyhand บน Mac ไม่ตอบสนอง"
+          }
+        }
+      }
+    },
+    "Skyhand uses these only while your paired iPhone is connected." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skyhand ใช้สิทธิ์เหล่านี้เฉพาะตอนที่ iPhone ที่จับคู่ไว้เชื่อมต่ออยู่"
+          }
+        }
+      }
+    },
+    "Skyhand — connected to %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skyhand — เชื่อมต่อกับ %@ อยู่"
+          }
+        }
+      }
+    },
+    "Skyhand — waiting for a connection" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skyhand — รอการเชื่อมต่อ"
+          }
+        }
+      }
+    },
+    "Skyhand: %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skyhand: %@"
+          }
+        }
+      }
+    },
+    "Starting video" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังเริ่มภาพ"
+          }
+        }
+      }
+    },
+    "Starts Skyhand when you log in and reopens it if it stops responding. Turning this on restarts Skyhand once." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิด Skyhand ให้เองเมื่อเข้าสู่ระบบ และเปิดใหม่ให้ถ้าค้าง เมื่อเปิดตัวเลือกนี้ Skyhand จะเริ่มใหม่หนึ่งครั้ง"
+          }
+        }
+      }
+    },
+    "Status" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สถานะ"
+          }
+        }
+      }
+    },
+    "Stay reachable from iPhone, even when you're away from the Mac" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ต่อจาก iPhone ได้ตลอด แม้ไม่ได้ใช้ Mac อยู่"
+          }
+        }
+      }
+    },
+    "Stops idle sleep so iPhone can always reach this Mac. The display can still turn off. This turns back on each time Skyhand starts." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่ให้ Mac หลับเมื่อไม่ได้ใช้งาน เพื่อให้ iPhone ต่อเข้ามาได้เสมอ หน้าจอยังดับได้ตามปกติ ตัวเลือกนี้จะกลับมาเปิดทุกครั้งที่ Skyhand เริ่มทำงาน"
+          }
+        }
+      }
+    },
+    "Tap to see the Mac screen" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แตะเพื่อดูจอ Mac"
+          }
+        }
+      }
+    },
+    "Text, pictures and copied files go both ways while iPhone is connected, up to %lld MB at a time." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ข้อความ รูป และไฟล์ที่คัดลอกจะส่งถึงกันทั้งสองทางขณะ iPhone เชื่อมต่อ ครั้งละไม่เกิน %lld MB"
+          }
+        }
+      }
+    },
+    "That window is no longer open" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หน้าต่างนั้นปิดไปแล้ว"
+          }
+        }
+      }
+    },
+    "The Mac is already unlocked" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac ไม่ได้ล็อกอยู่แล้ว"
+          }
+        }
+      }
+    },
+    "The Mac is already unlocked, so the password wasn't typed" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac ไม่ได้ล็อกอยู่ จึงไม่ได้พิมพ์รหัส"
+          }
+        }
+      }
+    },
+    "The Mac isn't responding" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac ไม่ตอบสนอง"
+          }
+        }
+      }
+    },
+    "The Skyhand icon in the menu bar is bright while iPhone is connected and dimmed while it waits." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไอคอน Skyhand ในแถบเมนูจะสว่างเมื่อ iPhone เชื่อมต่ออยู่ และจางลงขณะรอการเชื่อมต่อ"
+          }
+        }
+      }
+    },
+    "The copied files are larger than %lld MB. Use Files in the app instead." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไฟล์ที่คัดลอกรวมกันใหญ่เกิน %lld MB ใช้หน้าไฟล์ในแอปแทน"
+          }
+        }
+      }
+    },
+    "The copied image is larger than %lld MB" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รูปที่คัดลอกใหญ่เกิน %lld MB"
+          }
+        }
+      }
+    },
+    "The data folder holds this Mac's key, the list of paired devices and Skyhand Wind setting." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "โฟลเดอร์ข้อมูลเก็บกุญแจของ Mac นี้ รายชื่ออุปกรณ์ที่จับคู่ และการตั้งค่าSkyhand Wind"
+          }
+        }
+      }
+    },
+    "The helper lets iPhone type your Mac password at the lock screen and login window, and restart past FileVault. It only answers paired devices and never stores the password." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตัวช่วยนี้ให้ iPhone พิมพ์รหัสผ่าน Mac ที่หน้าล็อกและหน้าเข้าสู่ระบบ และรีสตาร์ทข้ามหน้า FileVault ได้ ตอบเฉพาะอุปกรณ์ที่จับคู่แล้ว และไม่เก็บรหัสผ่านไว้"
+          }
+        }
+      }
+    },
+    "The key matches the one iPhone shows when pairing. The port can only be changed with the --port option." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กุญแจนี้ตรงกับที่ iPhone แสดงตอนจับคู่ เปลี่ยนพอร์ตได้ด้วยตัวเลือก --port เท่านั้น"
+          }
+        }
+      }
+    },
+    "The log on this Mac records connections, device names, network addresses, names of files received and errors. It never records passwords, pairing codes, screen contents or clipboard text." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "log บน Mac นี้บันทึกการเชื่อมต่อ ชื่ออุปกรณ์ ที่อยู่เครือข่าย ชื่อไฟล์ที่ได้รับ และข้อผิดพลาด โดยไม่บันทึกรหัสผ่าน รหัสจับคู่ เนื้อหาบนจอ หรือข้อความในคลิปบอร์ด"
+          }
+        }
+      }
+    },
+    "The selected area is too small" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พื้นที่ที่เลือกเล็กเกินไป"
+          }
+        }
+      }
+    },
+    "This Mac" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac เครื่องนี้"
+          }
+        }
+      }
+    },
+    "This Mac may be controlled remotely right now (%@). If someone asked you to do this, choose Don't Allow." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac เครื่องนี้อาจกำลังถูกควบคุมจากระยะไกลอยู่ (%@) ถ้ามีคนบอกให้คุณทำแบบนี้ ให้เลือก ไม่อนุญาต"
+          }
+        }
+      }
+    },
+    "This Mac may be controlled remotely right now (%@). Pairing gives a device full control of this Mac. Only pair an iPhone or iPad that you own and are holding. Skyhand, banks and the police will never ask you to pair. If someone asked you to do this, stop and hang up." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตอนนี้ Mac เครื่องนี้อาจกำลังถูกควบคุมจากที่อื่น (%@) การจับคู่จะให้อุปกรณ์นั้นควบคุม Mac ได้ทั้งเครื่อง จับคู่เฉพาะ iPhone หรือ iPad ของคุณที่อยู่ในมือเท่านั้น Skyhand ธนาคาร และตำรวจ จะไม่ขอให้คุณจับคู่เด็ดขาด ถ้ามีคนขอให้ทำ ให้หยุดแล้ววางสายทันที"
+          }
+        }
+      }
+    },
+    "This Mac's ID" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รหัสของ Mac นี้"
+          }
+        }
+      }
+    },
+    "This Mac's ID on the server" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รหัสของ Mac นี้บนเซิร์ฟเวอร์"
+          }
+        }
+      }
+    },
+    "This Mac's addresses · Click to copy" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ที่อยู่ของ Mac นี้ · คลิกเพื่อคัดลอก"
+          }
+        }
+      }
+    },
+    "This Mac's key" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กุญแจของ Mac นี้"
+          }
+        }
+      }
+    },
+    "This copy of Skyhand was built from source and does not update itself. The app from the download does." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skyhand ชุดนี้สร้างจากซอร์สโค้ด จึงไม่อัปเดตตัวเอง ส่วนแอปที่ดาวน์โหลดมาจะอัปเดตตัวเองได้"
+          }
+        }
+      }
+    },
+    "This device is signed in to your Apple Account and wants to pair with this Mac. Allow it only if it is yours and you have it with you.\n\nDevice key: %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อุปกรณ์นี้ใช้บัญชี Apple ของคุณ และขอจับคู่กับ Mac เครื่องนี้ อนุญาตเฉพาะเมื่อเป็นอุปกรณ์ของคุณและอยู่กับคุณตอนนี้\n\nกุญแจของอุปกรณ์: %@"
+          }
+        }
+      }
+    },
+    "Through Skyhand Wind" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ผ่านSkyhand Wind"
+          }
+        }
+      }
+    },
+    "Too many tries. Paused for 15 minutes." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลองผิดหลายครั้ง พักไว้ 15 นาที"
+          }
+        }
+      }
+    },
+    "Too many tries. Unlock is paused for 15 minutes." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลองผิดหลายครั้ง พักการปลดล็อก 15 นาที"
+          }
+        }
+      }
+    },
+    "Too many uploads at once. Try again when one finishes." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่งไฟล์พร้อมกันมากเกินไป รอให้ไฟล์หนึ่งเสร็จก่อนแล้วลองใหม่"
+          }
+        }
+      }
+    },
+    "Turn on %@" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิด %@"
+          }
+        }
+      }
+    },
+    "Turn on the curtain from iPhone to black out this Mac's screens while you work. iPhone still sees everything. At the Mac, press ⌃⌥⌘O or click the bar on the curtain, then enter the login password to lift it. Until then this Mac's own keyboard, mouse and trackpad do nothing else." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดม่านจาก iPhone เพื่อให้จอ Mac เป็นสีดำขณะคุณทำงาน โดย iPhone ยังเห็นทุกอย่างตามปกติ ที่ Mac ให้กด ⌃⌥⌘O หรือคลิกแถบบนม่าน แล้วใส่รหัสผ่านเข้าเครื่องเพื่อเปิดจอ ก่อนหน้านั้นคีย์บอร์ด เมาส์ และแทร็กแพดของ Mac เครื่องนี้จะทำอย่างอื่นไม่ได้"
+          }
+        }
+      }
+    },
+    "Turned it on already?" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดแล้วใช่ไหม"
+          }
+        }
+      }
+    },
+    "Typed the password, but the Mac is still locked. The password saved in the app may be wrong (try setting it again), or the screen wasn't on the password field." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พิมพ์รหัสแล้วแต่ยังล็อกอยู่ รหัสที่บันทึกในแอปอาจผิด (ลองตั้งใหม่) หรือหน้าจอไม่ได้อยู่ที่ช่องใส่รหัส"
+          }
+        }
+      }
+    },
+    "Unlock" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปลดล็อก"
+          }
+        }
+      }
+    },
+    "Unlock helper" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตัวช่วยปลดล็อก"
+          }
+        }
+      }
+    },
+    "Unlocked" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ปลดล็อกแล้ว"
+          }
+        }
+      }
+    },
+    "Unpair" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เลิกจับคู่"
+          }
+        }
+      }
+    },
+    "Unpair %@?" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เลิกจับคู่ %@ ใช่ไหม"
+          }
+        }
+      }
+    },
+    "Unpairing removes the device's key from this Mac. If it's connected, its session ends right away." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "การเลิกจับคู่จะลบกุญแจของอุปกรณ์นั้นออกจาก Mac นี้ ถ้ากำลังเชื่อมต่ออยู่ การเชื่อมต่อจะจบลงทันที"
+          }
+        }
+      }
+    },
+    "Unpair…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เลิกจับคู่…"
+          }
+        }
+      }
+    },
+    "Update to Skyhand %@…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อัปเดตเป็น Skyhand %@…"
+          }
+        }
+      }
+    },
+    "Upload data is out of order" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ข้อมูลที่อัปโหลดไม่ต่อเนื่อง"
+          }
+        }
+      }
+    },
+    "Upload not found" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่พบการอัปโหลดนี้"
+          }
+        }
+      }
+    },
+    "Version" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เวอร์ชัน"
+          }
+        }
+      }
+    },
+    "Video" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ภาพ"
+          }
+        }
+      }
+    },
+    "Waiting for a connection" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รอการเชื่อมต่อ"
+          }
+        }
+      }
+    },
+    "Waiting…" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รออยู่…"
+          }
+        }
+      }
+    },
+    "What's logged" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สิ่งที่บันทึกใน log"
+          }
+        }
+      }
+    },
+    "Wi-Fi / LAN" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wi-Fi / LAN"
+          }
+        }
+      }
+    },
+    "With FileVault on, a restart from iPhone skips the FileVault screen once, so you can reach the Mac again after it starts." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เมื่อเปิด FileVault อยู่ การรีสตาร์ทจาก iPhone จะข้ามหน้า FileVault หนึ่งครั้ง เพื่อให้ต่อเข้า Mac ได้อีกหลังเครื่องเปิดขึ้นมา"
+          }
+        }
+      }
+    },
+    "iPhone can't reach this Mac until Skyhand opens again." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone จะต่อเข้า Mac นี้ไม่ได้จนกว่าจะเปิด Skyhand อีกครั้ง"
+          }
+        }
+      }
+    },
+    "macOS asks you to turn on a few switches once. Click Allow and Skyhand shows you where each one is." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS ให้เปิดสวิตช์ไม่กี่ตัวครั้งเดียว กด “อนุญาต” แล้ว Skyhand จะพาไปและชี้ให้ดูว่าแต่ละตัวอยู่ตรงไหน"
+          }
+        }
+      }
+    },
+    "macOS may ask for your password or Touch ID." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS อาจขอรหัสผ่านหรือ Touch ID"
+          }
+        }
+      }
+    },
+    "The Mac couldn’t read the text just now. Try again in a moment." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตอนนี้ Mac ยังอ่านข้อความไม่ได้ รอสักครู่แล้วลองอีกครั้ง"
+          }
+        }
+      }
+    },
+    "show the code for pairing a new device" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แสดงรหัสสำหรับจับคู่เครื่องใหม่"
+          }
+        }
+      }
+    },
+    "Unpairing isn't saved yet: trying again" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ยังบันทึกการเลิกจับคู่ไม่สำเร็จ กำลังลองใหม่"
+          }
+        }
+      }
+    },
+    "The device is unpaired, but the Keychain didn't save it" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เลิกจับคู่แล้ว แต่ Keychain ยังบันทึกไม่สำเร็จ"
+          }
+        }
+      }
+    },
+    "The device can't connect any more. Skyhand keeps trying to save this: leave it open until the note in its menu is gone." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "อุปกรณ์นี้เชื่อมต่อไม่ได้แล้ว Skyhand จะลองบันทึกต่อไปเรื่อยๆ เปิดแอปทิ้งไว้จนกว่าข้อความเตือนในเมนูจะหายไป"
+          }
+        }
+      }
+    },
+    "Server" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เซิร์ฟเวอร์"
+          }
+        }
+      }
+    },
+    "Skyhand’s" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ของ Skyhand"
+          }
+        }
+      }
+    },
+    "My own" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ของฉันเอง"
+          }
+        }
+      }
+    },
+    "Server address" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ที่อยู่เซิร์ฟเวอร์"
+          }
+        }
+      }
+    },
+    "Server’s key" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กุญแจของเซิร์ฟเวอร์"
+          }
+        }
+      }
+    },
+    "iPhone shows the same key when it asks about this server" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone จะแสดงกุญแจเดียวกันนี้ตอนถามเรื่องเซิร์ฟเวอร์"
+          }
+        }
+      }
+    },
+    "Copy the address with its key, for iPhone" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คัดลอกที่อยู่พร้อมกุญแจ ไว้ใช้บน iPhone"
+          }
+        }
+      }
+    },
+    "Check and use" : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตรวจแล้วใช้เลย"
+          }
+        }
+      }
+    },
+    "For people who run Skyhand’s relay themselves. Put its key after the address, as the relay shows it when it starts. iPhones you pair from now on get this address; paired ones ask you once, the next time they reach this Mac. Notifications still go through Skyhand’s own service." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สำหรับคนที่เปิดเซิร์ฟเวอร์ relay ของ Skyhand ไว้ใช้เอง ให้ใส่กุญแจต่อท้ายที่อยู่ ตามที่โปรแกรม relay แสดงตอนเริ่มทำงาน iPhone ที่จับคู่หลังจากนี้จะได้ที่อยู่นี้ไปเอง ส่วนเครื่องที่จับคู่ไว้แล้วจะถามคุณหนึ่งครั้งเมื่อต่อถึง Mac เครื่องนี้ครั้งหน้า การแจ้งเตือนยังส่งผ่านบริการของ Skyhand"
+          }
+        }
+      }
+    },
+    "No answer from %@. Check the address and that the server is running. Nothing was changed." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ ไม่ตอบ ตรวจที่อยู่และดูว่าเซิร์ฟเวอร์เปิดอยู่ ยังไม่มีอะไรเปลี่ยน"
+          }
+        }
+      }
+    },
+    "The server’s certificate can’t be checked. Add its key after the address: relay.example.com:7443#key. Nothing was changed." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตรวจใบรับรองของเซิร์ฟเวอร์ไม่ได้ ให้ใส่กุญแจต่อท้ายที่อยู่ เช่น relay.example.com:7443#กุญแจ ยังไม่มีอะไรเปลี่ยน"
+          }
+        }
+      }
+    },
+    "The server has another key than the one in this address, or it runs without TLS. Nothing was changed." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กุญแจของเซิร์ฟเวอร์ไม่ตรงกับในที่อยู่นี้ หรือเซิร์ฟเวอร์ไม่ได้เปิด TLS ยังไม่มีอะไรเปลี่ยน"
+          }
+        }
+      }
+    },
+    "Something answers at %@, but it isn’t Skyhand’s relay. Nothing was changed." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "มีเซิร์ฟเวอร์ตอบที่ %@ แต่ไม่ใช่ relay ของ Skyhand ยังไม่มีอะไรเปลี่ยน"
+          }
+        }
+      }
+    },
+    "That isn’t a server address. It looks like relay.example.com, or relay.example.com:7443#key." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "นี่ไม่ใช่ที่อยู่เซิร์ฟเวอร์ ต้องเป็นแบบ relay.example.com หรือ relay.example.com:7443#กุญแจ"
+          }
+        }
+      }
+    },
+    "Lets iPhone reach this Mac when a direct connection isn't possible. The server only passes encrypted data along." : {
+      "localizations" : {
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ช่วยให้ iPhone ต่อถึง Mac เครื่องนี้ได้เมื่อต่อตรงไม่ได้ เซิร์ฟเวอร์แค่ส่งต่อข้อมูลที่เข้ารหัสแล้ว"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
