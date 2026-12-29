@@ -21,7 +21,11 @@ enum Pad {
 extension GeometryProxy {
     /// How far down an iPad's own window buttons reach over the page; 0 on iPhone and when it fills the display.
     var windowButtons: CGFloat {
+        #if compiler(>=6.2)   // Xcode 26: older ones don't know containerCornerInsets
         if #available(iOS 26, *), Pad.on { max(0, containerCornerInsets.topLeading.height - safeAreaInsets.top) } else { 0 }
+        #else
+        0
+        #endif
     }
 }
 
