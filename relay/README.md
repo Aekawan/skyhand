@@ -5,7 +5,7 @@ port, no Tailscale. One static Go binary, standard library only, nothing written
 
 ## Run your own
 
-You need a small server with a public address, and Go 1.22 or later on any computer to build it.
+You need a small server with a public address, and Go 1.26.12 or later on any computer to build it (older versions have known weaknesses in their TLS code; Go fetches the right one by itself unless you turned that off).
 
 **1. Build** for the server (`GOARCH=arm64` for an ARM one).
 

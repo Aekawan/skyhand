@@ -16,8 +16,8 @@
 # To move to another Sparkle release, change both lines. The checksum must be the `checksum` in
 # Sparkle's own Package.swift at that tag:
 #   https://github.com/sparkle-project/Sparkle/blob/<version>/Package.swift
-VERSION=2.11.0
-SHA256=f5328479d1cc4474e22ee872b4bba05f1db736490aedf9edfa50cf07f98a6c15
+VERSION=2.11.1
+SHA256=a2117a9371eae8058cee212525e16c0613b553ab068e66e70642e3b0a3ef9628
 
 set -euo pipefail
 cd "${0:A:h}/.."
