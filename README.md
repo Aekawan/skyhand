@@ -35,6 +35,7 @@ between the two is [drawn below](#-open-core-and-the-skyhand-app).
 
 - [🚀 What you can do](#-what-you-can-do)
 - [📸 Screenshots](#-screenshots)
+- [🛡️ Only use it on your own Mac](#️-only-use-it-on-your-own-mac)
 - [📦 Get it](#-get-it)
 - [🧩 Open core and the Skyhand app](#-open-core-and-the-skyhand-app)
 - [🛠 Build from source](#-build-from-source)
@@ -158,6 +159,16 @@ Added by the Skyhand app ([not in this repository](#-open-core-and-the-skyhand-a
 </table>
 
 All pictures are of the Skyhand app with sample data. More at **[skyhand.sikram.co](https://skyhand.sikram.co)**.
+
+## 🛡️ Only use it on your own Mac
+
+A paired phone can see and control the whole Mac. Use Skyhand only on a Mac you own, or one whose owner has given you permission.
+
+- **Don't install it because someone called or messaged you**, even if they say they are from your bank, the police or tech support. Don't let them scan your pairing QR code, and don't send anyone a picture of it. We never contact you to ask you to pair a device.
+- **See who is connected.** Open the Skyhand menu in the Mac's menu bar. It shows the name of the connected device, and **Disconnect** cuts it off right away.
+- **See a device you don't know?** Open **Paired devices**, choose **Unpair…**, then change your Mac's password.
+
+Don't use Skyhand to secretly watch or control someone else's computer. It may be against the law. To report misuse, write to support@sikram.co.
 
 ## 📦 Get it
 
